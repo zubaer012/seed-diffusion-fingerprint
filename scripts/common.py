@@ -1,6 +1,12 @@
-"""Shared pieces for the seed-fingerprint project: models, data, DDIM sampler."""
+"""Shared pieces for the seed-fingerprint project: paths, splits, models, DDIM sampler, run metadata,
+and the progress file that the live monitor reads."""
+import datetime
+import json
 import os
 import random
+import subprocess
+import sys
+import time
 
 import numpy as np
 import torch
@@ -9,18 +15,30 @@ import torchvision
 from diffusers import UNet2DModel
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DATA = os.path.join(ROOT, "data")
-CKPT = os.path.join(ROOT, "checkpoints")
-SAMPLES = os.path.join(ROOT, "samples")
-RESULTS = os.path.join(ROOT, "results")
-PLOTS = os.path.join(ROOT, "plots")
-LOGS = os.path.join(ROOT, "logs")
+DATA = os.path.join(ROOT, "data")  # inputs are shared between the real run and the smoke test
+# GENAI_OUT redirects every output (checkpoints, samples, results, logs) - the smoke test uses this.
+OUT = os.environ.get("GENAI_OUT", ROOT)
+CKPT = os.path.join(OUT, "checkpoints")
+SAMPLES = os.path.join(OUT, "samples")
+RESULTS = os.path.join(OUT, "results")
+PLOTS = os.path.join(OUT, "plots")
+LOGS = os.path.join(OUT, "logs")
 for d in (CKPT, SAMPLES, RESULTS, PLOTS, LOGS):
     os.makedirs(d, exist_ok=True)
 
+SMOKE = os.environ.get("GENAI_SMOKE") == "1"
 T = 1000
-N_PER_MODEL = 10_000
-N_TRAIN = 8_000  # noise indices 0..7999 train the classifier, 8000..9999 test it
+N_PER_MODEL = 400 if SMOKE else 10_000  # images per model and condition; index i = noise index i
+# Split by noise index, identical for every source: train | val (curves only, never used to pick
+# anything) | test. No noise vector appears in two splits.
+N_TRAIN = int(0.72 * N_PER_MODEL)   # 7,200
+N_VAL_END = int(0.80 * N_PER_MODEL)  # 7,200..7,999 -> 800 val
+# test = 8,000..9,999 -> 2,000
+
+
+def ckpt_step(label):
+    """'80k' -> 80000 training steps (the smoke test shrinks 'k' to 1 step so it finishes in minutes)."""
+    return int(label.rstrip("k")) * (1 if SMOKE else 1000)
 
 
 def seed_everything(seed):
@@ -30,13 +48,19 @@ def seed_everything(seed):
     torch.cuda.manual_seed_all(seed)
 
 
-def load_cifar_uint8():
-    """CIFAR-10 training set as uint8 (50000, 32, 32, 3)."""
-    return np.load(os.path.join(DATA, "cifar10_train.npz"))["x"]
+def load_cifar_uint8(split="train"):
+    """CIFAR-10 as uint8 (N, 32, 32, 3); train = 50,000, test = 10,000."""
+    return np.load(os.path.join(DATA, f"cifar10_{split}.npz"))["x"]
+
+
+def real_split_sources():
+    """Negative control: CIFAR-10 training images split at random into four fake 'sources'."""
+    x = load_cifar_uint8()[np.random.default_rng(777).permutation(50000)[:4 * N_PER_MODEL]]
+    return [x[i * N_PER_MODEL:(i + 1) * N_PER_MODEL] for i in range(4)]
 
 
 def ddpm_unet(width=64):
-    # google/ddpm-cifar10-32 layout with base width as a knob (w64 = about 9M params).
+    # google/ddpm-cifar10-32 layout with base width as a knob (w64 = 8.95M params).
     return UNet2DModel(
         sample_size=32,
         in_channels=3,
@@ -49,7 +73,8 @@ def ddpm_unet(width=64):
 
 
 def alphas_cumprod(device):
-    betas = torch.linspace(1e-4, 0.02, T, dtype=torch.float64)
+    # linear beta schedule 1e-4 -> 0.02, T = 1000 (Ho et al. 2020); float32 like diffusers
+    betas = torch.linspace(1e-4, 0.02, T, dtype=torch.float32)
     return torch.cumprod(1.0 - betas, 0).to(device)
 
 
@@ -96,25 +121,81 @@ def to_uint8(x):
 
 
 @torch.no_grad()
-def ddim_sample(model, x_T, eta, step_noise_fn, n_steps=100):
-    """DDIM (Song et al.) with 'leading' spacing, x0 clipping and final alpha = 1, as in diffusers.
+def ddim_sample(model, x_T, eta, step_noise_fn, n_steps=100, on_step=None, autocast=True, start_index=0, num_run=None):
+    """DDIM (Song et al. 2021), written out so every line can be explained. Matches diffusers'
+    DDIMScheduler (leading spacing, x0 clipped to [-1, 1], final alpha = 1); see scripts/test_ddim.py.
 
     step_noise_fn(k) returns the noise z_k for sampler step k (only used when eta > 0),
     so the caller controls whether per-step noise is shared across models.
     """
     device = x_T.device
     ac = alphas_cumprod(device)
-    ts = (torch.arange(n_steps) * (T // n_steps)).flip(0).tolist()  # 990, 980, ..., 0
+    stride = T // n_steps
+    ts = (torch.arange(n_steps) * stride).flip(0).tolist()  # 990, 980, ..., 0
     x = x_T.float()
     for k, t in enumerate(ts):
-        a_t = ac[t].float()
-        a_prev = ac[t - T // n_steps].float() if t - T // n_steps >= 0 else torch.tensor(1.0, device=device)
+        if k < start_index or (num_run is not None and k >= start_index + num_run):
+            continue  # (only used by the unit test, to run a single step)
+        a_t = ac[t]
+        a_prev = ac[t - stride] if t - stride >= 0 else torch.tensor(1.0, device=device)
         tt = torch.full((x.shape[0],), t, device=device, dtype=torch.long)
-        with torch.autocast("cuda", dtype=torch.bfloat16):
+        with torch.autocast("cuda", dtype=torch.bfloat16, enabled=autocast):
             eps = model(x, tt).sample.float()
-        x0 = ((x - (1 - a_t).sqrt() * eps) / a_t.sqrt()).clamp(-1, 1)
-        sigma = eta * ((1 - a_prev) / (1 - a_t)).sqrt() * (1 - a_t / a_prev).sqrt()
+        x0 = ((x - (1 - a_t).sqrt() * eps) / a_t.sqrt()).clamp(-1, 1)          # predicted clean image
+        sigma = eta * ((1 - a_prev) / (1 - a_t)).sqrt() * (1 - a_t / a_prev).sqrt()  # eta=1 -> DDPM variance
         x = a_prev.sqrt() * x0 + (1 - a_prev - sigma**2).clamp(min=0).sqrt() * eps
         if eta > 0:
             x = x + sigma * step_noise_fn(k)
+        if on_step is not None:
+            on_step(k + 1)
     return x
+
+
+def git_commit():
+    try:
+        h = subprocess.run(["git", "rev-parse", "--short", "HEAD"], cwd=ROOT, capture_output=True, text=True).stdout.strip()
+        dirty = subprocess.run(["git", "status", "--porcelain", "--untracked-files=no"], cwd=ROOT,
+                               capture_output=True, text=True).stdout.strip()
+        return h + ("-dirty" if dirty else "")
+    except Exception:
+        return "unknown"
+
+
+def run_meta(args=None):
+    """What produced a number: code version, config, seed, hardware, time."""
+    import diffusers
+    return {"git_commit": git_commit(), "argv": sys.argv, "config": vars(args) if args is not None else None,
+            "gpu": torch.cuda.get_device_name(0) if torch.cuda.is_available() else "cpu",
+            "torch": torch.__version__, "diffusers": diffusers.__version__,
+            "smoke": SMOKE, "finished": datetime.datetime.now().isoformat(timespec="seconds")}
+
+
+def save_json(obj, path):
+    tmp = path + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump(obj, f, indent=1)
+    os.replace(tmp, path)
+
+
+class Progress:
+    """Writes logs/progress.json for the live monitor (scripts/monitor.py). Throttled to one write
+    every 2 s; the time stamp doubles as a heartbeat, so a hung job shows up as STALLED."""
+
+    def __init__(self, task, total, unit="step"):
+        self.path = os.path.join(LOGS, "progress.json")
+        self.task, self.total, self.unit = task, total, unit
+        self.t0, self.last = time.time(), 0.0
+        self.update(0, force=True)
+
+    def update(self, done, force=False, **metrics):
+        now = time.time()
+        if not force and now - self.last < 2.0 and done < self.total:
+            return
+        self.last = now
+        state = {"task": self.task, "done": done, "total": self.total, "unit": self.unit,
+                 "started": self.t0, "updated": now, "pid": os.getpid(),
+                 "metrics": {k: (float(v) if isinstance(v, (int, float, np.floating)) else str(v)) for k, v in metrics.items()}}
+        try:
+            save_json(state, self.path)
+        except OSError:
+            pass  # the monitor may be reading the file; next update will succeed
