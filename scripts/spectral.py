@@ -1,4 +1,4 @@
-"""Hand-crafted frequency baseline (after Frank et al. 2020): per-channel 2-D DCT log-magnitude spectrum,
+﻿"""Hand-crafted frequency baseline (after Frank et al. 2020): per-channel 2-D DCT log-magnitude spectrum,
 standardized, multinomial logistic regression. Same train / val / test split as classify.py; the L2
 strength C is tuned on the val split, then the chosen model is scored once on test.
 
@@ -16,7 +16,7 @@ from common import N_PER_MODEL, N_TRAIN, N_VAL_END, RESULTS, SAMPLES, Progress, 
 
 ap = argparse.ArgumentParser()
 ap.add_argument("--cond", required=True)
-ap.add_argument("--Cs", default="0.001,0.01,0.1,1")
+ap.add_argument("--Cs", default="0.0001,0.001,0.01,0.1,1")
 args = ap.parse_args()
 out_path = os.path.join(RESULTS, f"spectral_{args.cond}.json")
 if os.path.exists(out_path):
