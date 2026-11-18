@@ -1,0 +1,13 @@
+.venv/
+data/
+checkpoints/
+samples/
+archive/
+__pycache__/
+*.pt
+*.npy
+*.npz
+*.parquet
+smoke/
+logs/*.out
+logs/status*.json
