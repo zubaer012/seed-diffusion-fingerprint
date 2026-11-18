@@ -1,0 +1,62 @@
+
+########## pipeline started 2026-11-18 16:06:46 (pid 13184, full run, 145 stages)
+
+===== [1/145] Test: my DDIM loop matches diffusers DDIMScheduler  (2026-11-18 16:06:46)
+eta=0.0: timesteps 990..0, worst single-step |mine - diffusers| = 2.38e-07, after all 100 steps = 1.71e-04
+eta=1.0: timesteps 990..0, worst single-step |mine - diffusers| = 4.77e-07, after all 100 steps = 1.13e-06
+DDIM test passed
+
+===== [2/145] Test: stop + resume training gives the identical model  (2026-11-18 16:06:52)
+max weight difference straight vs resumed after 60 steps: 0.00e+00 (largest weight 1.01)
+resume test passed
+
+===== [3/145] Sanity check: FID of real CIFAR-10 test vs train (expect ~3)  (2026-11-18 16:07:22)
+real_test source 0: FID 3.24
+
+===== [4/145] Train DCGAN seed 0 (+ samples)  (2026-11-18 16:07:49)
+done dcgan 0
+
+===== [5/145] Train DCGAN seed 1 (+ samples)  (2026-11-18 16:08:40)
+done dcgan 1
+
+===== [6/145] Train DCGAN seed 2 (+ samples)  (2026-11-18 16:09:31)
+done dcgan 2
+
+===== [7/145] Train DCGAN seed 3 (+ samples)  (2026-11-18 16:10:22)
+done dcgan 3
+
+===== [8/145] Classifier gan_sep seed 0  (2026-11-18 16:11:13)
+gan_sep seed 0: test acc 0.9991 (chance 0.25) jpeg 0.9501 blur1 0.8812 final train acc 1.000 (59s)
+
+===== [9/145] Classifier gan_sep seed 1  (2026-11-18 16:12:19)
+gan_sep seed 1: test acc 0.9988 (chance 0.25) jpeg 0.9350 blur1 0.8374 final train acc 1.000 (63s)
+
+===== [10/145] Classifier gan_sep seed 2  (2026-11-18 16:13:31)
+gan_sep seed 2: test acc 0.9998 (chance 0.25) jpeg 0.9511 blur1 0.8630 final train acc 1.000 (59s)
+
+===== [11/145] Spectral baseline gan_sep  (2026-11-18 16:14:38)
+spectral gan_sep: test 0.8740 (C=0.001, val 0.8672)
+
+===== [12/145] Generator checks gan_sep  (2026-11-18 16:15:05)
+gan_sep source 0: FID 63.57
+gan_sep source 1: FID 61.28
+gan_sep source 2: FID 60.21
+gan_sep source 3: FID 58.13
+gan_sep: SSCD 0.236 repro 0.000 MAE 0.2920
+
+===== [13/145] Classifier gan_shared seed 0  (2026-11-18 16:16:53)
+gan_shared seed 0: test acc 0.9996 (chance 0.25) jpeg 0.9469 blur1 0.8454 final train acc 1.000 (59s)
+
+===== [14/145] Classifier gan_shared seed 1  (2026-11-18 16:17:59)
+gan_shared seed 1: test acc 0.9991 (chance 0.25) jpeg 0.9403 blur1 0.8276 final train acc 1.000 (59s)
+
+===== [15/145] Classifier gan_shared seed 2  (2026-11-18 16:19:05)
+gan_shared seed 2: test acc 0.9992 (chance 0.25) jpeg 0.9457 blur1 0.8731 final train acc 1.000 (59s)
+
+===== [16/145] Spectral baseline gan_shared  (2026-11-18 16:20:11)
+spectral gan_shared: test 0.8696 (C=0.001, val 0.8681)
+
+===== [17/145] Generator checks gan_shared  (2026-11-18 16:20:38)
+gan_shared: SSCD 0.236 repro 0.000 MAE 0.2932
+
+===== [18/145] Classifier real_split seed 0  (2026-11-18 16:21:08)

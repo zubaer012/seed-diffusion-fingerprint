@@ -1,0 +1,28 @@
+{
+ "cond": "real_test",
+ "n_per_source": 10000,
+ "fid": {
+  "0": 3.236912711352204
+ },
+ "fid_mean": 3.236912711352204,
+ "meta": {
+  "git_commit": "c430bea",
+  "argv": [
+   "C:\\Users\\user\\Desktop\\genai\\scripts\\gen_checks.py",
+   "--cond",
+   "real_test",
+   "--fid",
+   "--no_sscd"
+  ],
+  "config": {
+   "cond": "real_test",
+   "fid": true,
+   "no_sscd": true
+  },
+  "gpu": "NVIDIA GeForce RTX 5080",
+  "torch": "2.15.0+cu132",
+  "diffusers": "0.41.0",
+  "smoke": false,
+  "finished": "2026-11-18T16:07:47"
+ }
+}

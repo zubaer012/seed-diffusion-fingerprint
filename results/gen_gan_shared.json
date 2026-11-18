@@ -1,0 +1,57 @@
+{
+ "cond": "gan_shared",
+ "n_per_source": 10000,
+ "pairs": {
+  "0v1": {
+   "sscd_mean": 0.23823954164981842,
+   "repro_score": 0.0,
+   "pixel_mae": 0.29499998688697815
+  },
+  "0v2": {
+   "sscd_mean": 0.2345944344997406,
+   "repro_score": 0.0,
+   "pixel_mae": 0.29769209027290344
+  },
+  "0v3": {
+   "sscd_mean": 0.2323714792728424,
+   "repro_score": 0.0,
+   "pixel_mae": 0.29558372497558594
+  },
+  "1v2": {
+   "sscd_mean": 0.24072052538394928,
+   "repro_score": 0.0,
+   "pixel_mae": 0.28930237889289856
+  },
+  "1v3": {
+   "sscd_mean": 0.23656542599201202,
+   "repro_score": 0.0,
+   "pixel_mae": 0.28830283880233765
+  },
+  "2v3": {
+   "sscd_mean": 0.23230873048305511,
+   "repro_score": 0.0,
+   "pixel_mae": 0.2930569648742676
+  }
+ },
+ "sscd_mean": 0.2358000228802363,
+ "repro_score": 0.0,
+ "pixel_mae": 0.29315633078416187,
+ "meta": {
+  "git_commit": "c430bea",
+  "argv": [
+   "C:\\Users\\user\\Desktop\\genai\\scripts\\gen_checks.py",
+   "--cond",
+   "gan_shared"
+  ],
+  "config": {
+   "cond": "gan_shared",
+   "fid": false,
+   "no_sscd": false
+  },
+  "gpu": "NVIDIA GeForce RTX 5080",
+  "torch": "2.15.0+cu132",
+  "diffusers": "0.41.0",
+  "smoke": false,
+  "finished": "2026-11-18T16:21:06"
+ }
+}

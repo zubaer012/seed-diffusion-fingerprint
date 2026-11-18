@@ -182,7 +182,8 @@ class Progress:
     every 2 s; the time stamp doubles as a heartbeat, so a hung job shows up as STALLED."""
 
     def __init__(self, task, total, unit="step"):
-        self.path = os.path.join(LOGS, "progress.json")
+        # GENAI_PROGRESS_FILE lets a side job run without overwriting the main pipeline's progress file
+        self.path = os.environ.get("GENAI_PROGRESS_FILE", os.path.join(LOGS, "progress.json"))
         self.task, self.total, self.unit = task, total, unit
         self.t0, self.last = time.time(), 0.0
         self.update(0, force=True)

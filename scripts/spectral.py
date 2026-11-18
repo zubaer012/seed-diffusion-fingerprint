@@ -1,4 +1,4 @@
-﻿"""Hand-crafted frequency baseline (after Frank et al. 2020): per-channel 2-D DCT log-magnitude spectrum,
+"""Hand-crafted frequency baseline (after Frank et al. 2020): per-channel 2-D DCT log-magnitude spectrum,
 standardized, multinomial logistic regression. Same train / val / test split as classify.py; the L2
 strength C is tuned on the val split, then the chosen model is scored once on test.
 

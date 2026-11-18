@@ -1,0 +1,28 @@
+{
+ "cond": "gan_sep",
+ "acc": 0.874,
+ "best_C": 0.001,
+ "val_acc_by_C": {
+  "0.001": 0.8671875,
+  "0.01": 0.8421875,
+  "0.1": 0.8159375,
+  "1.0": 0.8103125
+ },
+ "meta": {
+  "git_commit": "c430bea",
+  "argv": [
+   "C:\\Users\\user\\Desktop\\genai\\scripts\\spectral.py",
+   "--cond",
+   "gan_sep"
+  ],
+  "config": {
+   "cond": "gan_sep",
+   "Cs": "0.001,0.01,0.1,1"
+  },
+  "gpu": "NVIDIA GeForce RTX 5080",
+  "torch": "2.15.0+cu132",
+  "diffusers": "0.41.0",
+  "smoke": false,
+  "finished": "2026-11-18T16:15:04"
+ }
+}

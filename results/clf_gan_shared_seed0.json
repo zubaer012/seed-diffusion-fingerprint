@@ -1,0 +1,266 @@
+{
+ "cond": "gan_shared",
+ "sources": [
+  0,
+  1,
+  2,
+  3
+ ],
+ "seed": 0,
+ "chance": 0.25,
+ "n_train": 28800,
+ "n_val": 3200,
+ "n_test": 8000,
+ "train_sec": 59.09324839999954,
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 0.7342282009444067,
+   "train_acc": 0.6875348772321429,
+   "val_acc": 0.92125
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.09243914105796389,
+   "train_acc": 0.9673200334821429,
+   "val_acc": 0.9725
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.0390942540751504,
+   "train_acc": 0.9868861607142857,
+   "val_acc": 0.9534375
+  },
+  {
+   "epoch": 4,
+   "train_loss": 0.021291487151756883,
+   "train_acc": 0.9930943080357143,
+   "val_acc": 0.9825
+  },
+  {
+   "epoch": 5,
+   "train_loss": 0.01428289492365106,
+   "train_acc": 0.9953264508928571,
+   "val_acc": 0.990625
+  },
+  {
+   "epoch": 6,
+   "train_loss": 0.010504936932453088,
+   "train_acc": 0.9961635044642857,
+   "val_acc": 0.98875
+  },
+  {
+   "epoch": 7,
+   "train_loss": 0.007192748328504551,
+   "train_acc": 0.9975237165178571,
+   "val_acc": 0.9965625
+  },
+  {
+   "epoch": 8,
+   "train_loss": 0.004986706052607458,
+   "train_acc": 0.9981863839285714,
+   "val_acc": 0.9928125
+  },
+  {
+   "epoch": 9,
+   "train_loss": 0.005883645744428837,
+   "train_acc": 0.9976632254464286,
+   "val_acc": 0.995
+  },
+  {
+   "epoch": 10,
+   "train_loss": 0.0031255523956912968,
+   "train_acc": 0.9988839285714286,
+   "val_acc": 0.9940625
+  },
+  {
+   "epoch": 11,
+   "train_loss": 0.0020392403987768504,
+   "train_acc": 0.9993024553571429,
+   "val_acc": 0.99375
+  },
+  {
+   "epoch": 12,
+   "train_loss": 0.001360960674771507,
+   "train_acc": 0.9996512276785714,
+   "val_acc": 0.9978125
+  },
+  {
+   "epoch": 13,
+   "train_loss": 0.0010009471152443439,
+   "train_acc": 0.999755859375,
+   "val_acc": 0.9984375
+  },
+  {
+   "epoch": 14,
+   "train_loss": 0.00042646508830200346,
+   "train_acc": 0.9999651227678571,
+   "val_acc": 0.9978125
+  },
+  {
+   "epoch": 15,
+   "train_loss": 0.00021802558746588017,
+   "train_acc": 1.0,
+   "val_acc": 0.998125
+  },
+  {
+   "epoch": 16,
+   "train_loss": 0.00019002177785815938,
+   "train_acc": 1.0,
+   "val_acc": 0.998125
+  },
+  {
+   "epoch": 17,
+   "train_loss": 0.00021032406948506832,
+   "train_acc": 1.0,
+   "val_acc": 0.998125
+  },
+  {
+   "epoch": 18,
+   "train_loss": 0.00015872536875706698,
+   "train_acc": 1.0,
+   "val_acc": 0.9990625
+  },
+  {
+   "epoch": 19,
+   "train_loss": 0.00014242324479190365,
+   "train_acc": 1.0,
+   "val_acc": 0.9990625
+  },
+  {
+   "epoch": 20,
+   "train_loss": 0.00015385544975288212,
+   "train_acc": 1.0,
+   "val_acc": 0.9990625
+  },
+  {
+   "epoch": 21,
+   "train_loss": 0.00017179425256992026,
+   "train_acc": 1.0,
+   "val_acc": 0.99875
+  },
+  {
+   "epoch": 22,
+   "train_loss": 0.0001755615687995617,
+   "train_acc": 1.0,
+   "val_acc": 0.999375
+  },
+  {
+   "epoch": 23,
+   "train_loss": 0.00016885423766715185,
+   "train_acc": 1.0,
+   "val_acc": 0.9990625
+  },
+  {
+   "epoch": 24,
+   "train_loss": 0.00017826472841469304,
+   "train_acc": 1.0,
+   "val_acc": 0.999375
+  },
+  {
+   "epoch": 25,
+   "train_loss": 0.000193492164336411,
+   "train_acc": 1.0,
+   "val_acc": 0.9990625
+  },
+  {
+   "epoch": 26,
+   "train_loss": 0.00019916576483020826,
+   "train_acc": 1.0,
+   "val_acc": 0.9990625
+  },
+  {
+   "epoch": 27,
+   "train_loss": 0.00017116139393432865,
+   "train_acc": 1.0,
+   "val_acc": 0.9990625
+  },
+  {
+   "epoch": 28,
+   "train_loss": 0.00017101614503189921,
+   "train_acc": 1.0,
+   "val_acc": 0.999375
+  },
+  {
+   "epoch": 29,
+   "train_loss": 0.0001828945823945105,
+   "train_acc": 1.0,
+   "val_acc": 0.9990625
+  },
+  {
+   "epoch": 30,
+   "train_loss": 0.00020675326231867075,
+   "train_acc": 1.0,
+   "val_acc": 0.9990625
+  }
+ ],
+ "meta": {
+  "git_commit": "c430bea",
+  "argv": [
+   "C:\\Users\\user\\Desktop\\genai\\scripts\\classify.py",
+   "--cond",
+   "gan_shared",
+   "--seed",
+   "0"
+  ],
+  "config": {
+   "cond": "gan_shared",
+   "seed": 0,
+   "sources": "0,1,2,3",
+   "epochs": 30,
+   "bs": 256,
+   "lr": 0.1
+  },
+  "gpu": "NVIDIA GeForce RTX 5080",
+  "torch": "2.15.0+cu132",
+  "diffusers": "0.41.0",
+  "smoke": false,
+  "finished": "2026-11-18T16:17:56"
+ },
+ "clean": {
+  "acc": 0.999625,
+  "confusion": [
+   [
+    1999,
+    1,
+    0,
+    0
+   ],
+   [
+    0,
+    1999,
+    1,
+    0
+   ],
+   [
+    0,
+    0,
+    2000,
+    0
+   ],
+   [
+    0,
+    0,
+    1,
+    1999
+   ]
+  ],
+  "pairwise": {
+   "0v1": 0.99975,
+   "0v2": 1.0,
+   "0v3": 1.0,
+   "1v2": 0.99975,
+   "1v3": 1.0,
+   "2v3": 0.99975
+  }
+ },
+ "jpeg75": {
+  "acc": 0.946875
+ },
+ "blur0.5": {
+  "acc": 0.999125
+ },
+ "blur1.0": {
+  "acc": 0.845375
+ }
+}
