@@ -1,0 +1,57 @@
+{
+ "cond": "ddpm_sep_eta1_ema_80k",
+ "n_per_source": 10000,
+ "pairs": {
+  "0v1": {
+   "sscd_mean": 0.18508939445018768,
+   "repro_score": 0.0,
+   "pixel_mae": 0.27354124188423157
+  },
+  "0v2": {
+   "sscd_mean": 0.18456752598285675,
+   "repro_score": 0.0,
+   "pixel_mae": 0.27300170063972473
+  },
+  "0v3": {
+   "sscd_mean": 0.1857185661792755,
+   "repro_score": 0.0,
+   "pixel_mae": 0.2741549611091614
+  },
+  "1v2": {
+   "sscd_mean": 0.1846342235803604,
+   "repro_score": 0.0,
+   "pixel_mae": 0.2721080780029297
+  },
+  "1v3": {
+   "sscd_mean": 0.18614007532596588,
+   "repro_score": 0.0,
+   "pixel_mae": 0.2741549611091614
+  },
+  "2v3": {
+   "sscd_mean": 0.18443863093852997,
+   "repro_score": 0.0,
+   "pixel_mae": 0.27345386147499084
+  }
+ },
+ "sscd_mean": 0.18509806940952936,
+ "repro_score": 0.0,
+ "pixel_mae": 0.27340246737003326,
+ "meta": {
+  "git_commit": "8046c2c-dirty",
+  "argv": [
+   "C:\\Users\\user\\Desktop\\genai\\scripts\\gen_checks.py",
+   "--cond",
+   "ddpm_sep_eta1_ema_80k"
+  ],
+  "config": {
+   "cond": "ddpm_sep_eta1_ema_80k",
+   "fid": false,
+   "no_sscd": false
+  },
+  "gpu": "NVIDIA GeForce RTX 5080",
+  "torch": "2.15.0+cu132",
+  "diffusers": "0.41.0",
+  "smoke": false,
+  "finished": "2026-11-18T20:30:10"
+ }
+}

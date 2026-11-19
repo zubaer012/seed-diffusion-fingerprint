@@ -1,0 +1,29 @@
+{
+ "cond": "ddpm_sep_eta0_ema_40k",
+ "acc": 0.2465,
+ "best_C": 0.0001,
+ "val_acc_by_C": {
+  "0.0001": 0.2596875,
+  "0.001": 0.2475,
+  "0.01": 0.251875,
+  "0.1": 0.255625,
+  "1.0": 0.25625
+ },
+ "meta": {
+  "git_commit": "8046c2c-dirty",
+  "argv": [
+   "C:\\Users\\user\\Desktop\\genai\\scripts\\spectral.py",
+   "--cond",
+   "ddpm_sep_eta0_ema_40k"
+  ],
+  "config": {
+   "cond": "ddpm_sep_eta0_ema_40k",
+   "Cs": "0.0001,0.001,0.01,0.1,1"
+  },
+  "gpu": "NVIDIA GeForce RTX 5080",
+  "torch": "2.15.0+cu132",
+  "diffusers": "0.41.0",
+  "smoke": false,
+  "finished": "2026-11-18T21:35:31"
+ }
+}

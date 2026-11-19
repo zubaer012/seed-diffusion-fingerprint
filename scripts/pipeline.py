@@ -119,6 +119,13 @@ condition(G, "sep_eta1_ema_160k"); condition(G, "shared_eta1_ema_160k"); summari
 condition(G, "sep_eta0_raw_160k", fid=True); condition(G, "shared_eta0_raw_160k"); summarize(G)
 G = "12. Final summary"
 summarize(G)
+# Added Nov 19 after the first full run: raw-weight accuracy fell from 81% (80k) to 57% (160k), with one
+# checkpoint per point. More raw checkpoints show whether that is a trend; 120k EMA completes the EMA curve.
+G = "13. Follow-up: raw weights at 20k / 40k / 120k (+ EMA 120k)"
+for ck in ("20k", "40k", "120k"):
+    condition(G, f"sep_eta0_raw_{ck}", fid=True, sscd=False); condition(G, f"shared_eta0_raw_{ck}")
+    summarize(G)
+condition(G, "sep_eta0_ema_120k", fid=True, sscd=False); condition(G, "shared_eta0_ema_120k"); summarize(G)
 
 if args.smoke:  # keep the smoke run short: one classifier seed per condition
     stages = [s for s in stages if not (s["name"].startswith("Classifier") and s["name"].endswith(("seed 1", "seed 2")))]

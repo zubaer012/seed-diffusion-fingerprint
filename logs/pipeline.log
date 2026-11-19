@@ -60,3 +60,791 @@ spectral gan_shared: test 0.8696 (C=0.001, val 0.8681)
 gan_shared: SSCD 0.236 repro 0.000 MAE 0.2932
 
 ===== [18/145] Classifier real_split seed 0  (2026-11-18 16:21:08)
+real_split seed 0: test acc 0.2442 (chance 0.25) jpeg 0.2472 blur1 0.2516 final train acc 0.963 (61s)
+
+===== [19/145] Classifier real_split seed 1  (2026-11-18 16:22:17)
+real_split seed 1: test acc 0.2497 (chance 0.25) jpeg 0.2460 blur1 0.2509 final train acc 0.950 (73s)
+
+===== [20/145] Classifier real_split seed 2  (2026-11-18 16:23:48)
+real_split seed 2: test acc 0.2537 (chance 0.25) jpeg 0.2551 blur1 0.2522 final train acc 0.969 (58s)
+
+===== [21/145] Spectral baseline real_split  (2026-11-18 16:25:00)
+spectral real_split: test 0.2427 (C=0.001, val 0.2500)
+
+===== [22/145] Update results table and plots  (2026-11-18 16:25:24)
+summary written: 3 conditions
+
+===== [23/145] Train DDPM seed 0 to 80k steps  (2026-11-18 16:25:30)
+seed 0 step 2000 loss 0.0353 0.0396s/step
+seed 0 step 4000 loss 0.0337 0.0396s/step
+seed 0 step 6000 loss 0.0321 0.0395s/step
+seed 0 step 8000 loss 0.0318 0.0395s/step
+seed 0 step 10000 loss 0.0313 0.0395s/step
+seed 0 step 12000 loss 0.0307 0.0395s/step
+seed 0 step 14000 loss 0.0316 0.0395s/step
+seed 0 step 16000 loss 0.0306 0.0395s/step
+seed 0 step 18000 loss 0.0302 0.0395s/step
+seed 0 step 20000 loss 0.0309 0.0396s/step
+seed 0 step 22000 loss 0.0316 0.0395s/step
+seed 0 step 24000 loss 0.0305 0.0396s/step
+seed 0 step 26000 loss 0.0313 0.0396s/step
+seed 0 step 28000 loss 0.0299 0.0395s/step
+seed 0 step 30000 loss 0.0308 0.0395s/step
+seed 0 step 32000 loss 0.0302 0.0396s/step
+seed 0 step 34000 loss 0.0302 0.0396s/step
+seed 0 step 36000 loss 0.0305 0.0396s/step
+seed 0 step 38000 loss 0.0305 0.0396s/step
+seed 0 step 40000 loss 0.0299 0.0395s/step
+seed 0 step 42000 loss 0.0298 0.0395s/step
+seed 0 step 44000 loss 0.0304 0.0395s/step
+seed 0 step 46000 loss 0.0297 0.0395s/step
+seed 0 step 48000 loss 0.0291 0.0395s/step
+seed 0 step 50000 loss 0.0287 0.0395s/step
+seed 0 step 52000 loss 0.0302 0.0395s/step
+seed 0 step 54000 loss 0.0304 0.0395s/step
+seed 0 step 56000 loss 0.0293 0.0395s/step
+seed 0 step 58000 loss 0.0292 0.0395s/step
+seed 0 step 60000 loss 0.0292 0.0397s/step
+seed 0 step 62000 loss 0.0299 0.0396s/step
+seed 0 step 64000 loss 0.0290 0.0395s/step
+seed 0 step 66000 loss 0.0294 0.0395s/step
+seed 0 step 68000 loss 0.0292 0.0394s/step
+seed 0 step 70000 loss 0.0293 0.0395s/step
+seed 0 step 72000 loss 0.0295 0.0395s/step
+seed 0 step 74000 loss 0.0302 0.0395s/step
+seed 0 step 76000 loss 0.0289 0.0395s/step
+seed 0 step 78000 loss 0.0292 0.0395s/step
+seed 0 step 80000 loss 0.0289 0.0396s/step
+done C:\Users\user\Desktop\genai\checkpoints\ddpm_s0 step 80000
+
+===== [24/145] Train DDPM seed 1 to 80k steps  (2026-11-18 17:18:41)
+seed 1 step 2000 loss 0.0369 0.0395s/step
+seed 1 step 4000 loss 0.0332 0.0395s/step
+seed 1 step 6000 loss 0.0319 0.0395s/step
+seed 1 step 8000 loss 0.0329 0.0395s/step
+seed 1 step 10000 loss 0.0312 0.0395s/step
+seed 1 step 12000 loss 0.0313 0.0395s/step
+seed 1 step 14000 loss 0.0303 0.0395s/step
+seed 1 step 16000 loss 0.0311 0.0395s/step
+seed 1 step 18000 loss 0.0308 0.0395s/step
+seed 1 step 20000 loss 0.0306 0.0394s/step
+seed 1 step 22000 loss 0.0307 0.0395s/step
+seed 1 step 24000 loss 0.0296 0.0395s/step
+seed 1 step 26000 loss 0.0308 0.0394s/step
+seed 1 step 28000 loss 0.0305 0.0395s/step
+seed 1 step 30000 loss 0.0300 0.0395s/step
+seed 1 step 32000 loss 0.0311 0.0395s/step
+seed 1 step 34000 loss 0.0299 0.0395s/step
+seed 1 step 36000 loss 0.0299 0.0396s/step
+seed 1 step 38000 loss 0.0302 0.0395s/step
+seed 1 step 40000 loss 0.0295 0.0395s/step
+seed 1 step 42000 loss 0.0300 0.0395s/step
+seed 1 step 44000 loss 0.0300 0.0395s/step
+seed 1 step 46000 loss 0.0297 0.0395s/step
+seed 1 step 48000 loss 0.0302 0.0395s/step
+seed 1 step 50000 loss 0.0295 0.0395s/step
+seed 1 step 52000 loss 0.0304 0.0395s/step
+seed 1 step 54000 loss 0.0305 0.0395s/step
+seed 1 step 56000 loss 0.0304 0.0395s/step
+seed 1 step 58000 loss 0.0307 0.0395s/step
+seed 1 step 60000 loss 0.0302 0.0395s/step
+seed 1 step 62000 loss 0.0299 0.0396s/step
+seed 1 step 64000 loss 0.0289 0.0395s/step
+seed 1 step 66000 loss 0.0305 0.0395s/step
+seed 1 step 68000 loss 0.0299 0.0395s/step
+seed 1 step 70000 loss 0.0295 0.0395s/step
+seed 1 step 72000 loss 0.0291 0.0395s/step
+seed 1 step 74000 loss 0.0291 0.0395s/step
+seed 1 step 76000 loss 0.0295 0.0395s/step
+seed 1 step 78000 loss 0.0298 0.0395s/step
+seed 1 step 80000 loss 0.0297 0.0395s/step
+done C:\Users\user\Desktop\genai\checkpoints\ddpm_s1 step 80000
+
+===== [25/145] Sample shared_eta0_ema_80k (seeds 0,1)  (2026-11-18 18:11:36)
+shared_eta0_ema_80k source 0 (model seed 0, bank 1000000): 111s
+shared_eta0_ema_80k source 1 (model seed 1, bank 1000000): 69s
+
+===== [26/145] Classifier ddpm_shared_eta0_ema_80k seeds 0 vs 1  (2026-11-18 18:14:42)
+ddpm_shared_eta0_ema_80k_01way seed 0: test acc 0.5460 (chance 0.50) jpeg 0.5393 blur1 0.5262 final train acc 0.601 (29s)
+
+===== [27/145] Sample sep_eta0_ema_80k (seeds 0,1)  (2026-11-18 18:15:18)
+sep_eta0_ema_80k source 0 (model seed 0, bank 2000000): 72s
+sep_eta0_ema_80k source 1 (model seed 1, bank 2001000): 69s
+
+===== [28/145] Classifier ddpm_sep_eta0_ema_80k seeds 0 vs 1  (2026-11-18 18:17:46)
+ddpm_sep_eta0_ema_80k_01way seed 0: test acc 0.5095 (chance 0.50) jpeg 0.5120 blur1 0.5128 final train acc 0.988 (29s)
+
+===== [29/145] Update results table and plots  (2026-11-18 18:18:22)
+summary written: 5 conditions
+
+===== [30/145] Train DDPM seed 2 to 80k steps  (2026-11-18 18:18:28)
+seed 2 step 2000 loss 0.0371 0.0395s/step
+seed 2 step 4000 loss 0.0340 0.0394s/step
+seed 2 step 6000 loss 0.0318 0.0395s/step
+seed 2 step 8000 loss 0.0318 0.0395s/step
+seed 2 step 10000 loss 0.0315 0.0398s/step
+seed 2 step 12000 loss 0.0317 0.0395s/step
+seed 2 step 14000 loss 0.0314 0.0395s/step
+seed 2 step 16000 loss 0.0312 0.0395s/step
+seed 2 step 18000 loss 0.0312 0.0395s/step
+seed 2 step 20000 loss 0.0307 0.0412s/step
+seed 2 step 22000 loss 0.0311 0.0396s/step
+seed 2 step 24000 loss 0.0307 0.0395s/step
+seed 2 step 26000 loss 0.0309 0.0398s/step
+seed 2 step 28000 loss 0.0311 0.0396s/step
+seed 2 step 30000 loss 0.0302 0.0396s/step
+seed 2 step 32000 loss 0.0308 0.0394s/step
+seed 2 step 34000 loss 0.0303 0.0395s/step
+seed 2 step 36000 loss 0.0300 0.0395s/step
+seed 2 step 38000 loss 0.0302 0.0401s/step
+seed 2 step 40000 loss 0.0296 0.0401s/step
+seed 2 step 42000 loss 0.0304 0.0401s/step
+seed 2 step 44000 loss 0.0297 0.0396s/step
+seed 2 step 46000 loss 0.0302 0.0396s/step
+seed 2 step 48000 loss 0.0308 0.0396s/step
+seed 2 step 50000 loss 0.0293 0.0395s/step
+seed 2 step 52000 loss 0.0296 0.0395s/step
+seed 2 step 54000 loss 0.0302 0.0395s/step
+seed 2 step 56000 loss 0.0297 0.0395s/step
+seed 2 step 58000 loss 0.0294 0.0395s/step
+seed 2 step 60000 loss 0.0294 0.0396s/step
+seed 2 step 62000 loss 0.0298 0.0395s/step
+seed 2 step 64000 loss 0.0308 0.0394s/step
+seed 2 step 66000 loss 0.0294 0.0395s/step
+seed 2 step 68000 loss 0.0286 0.0395s/step
+seed 2 step 70000 loss 0.0297 0.0395s/step
+seed 2 step 72000 loss 0.0296 0.0395s/step
+seed 2 step 74000 loss 0.0285 0.0395s/step
+seed 2 step 76000 loss 0.0298 0.0394s/step
+seed 2 step 78000 loss 0.0307 0.0395s/step
+seed 2 step 80000 loss 0.0292 0.0395s/step
+done C:\Users\user\Desktop\genai\checkpoints\ddpm_s2 step 80000
+
+===== [31/145] Train DDPM seed 3 to 80k steps  (2026-11-18 19:11:32)
+seed 3 step 2000 loss 0.0366 0.0395s/step
+seed 3 step 4000 loss 0.0338 0.0395s/step
+seed 3 step 6000 loss 0.0324 0.0395s/step
+seed 3 step 8000 loss 0.0320 0.0395s/step
+seed 3 step 10000 loss 0.0322 0.0395s/step
+seed 3 step 12000 loss 0.0316 0.0395s/step
+seed 3 step 14000 loss 0.0326 0.0396s/step
+seed 3 step 16000 loss 0.0306 0.0396s/step
+seed 3 step 18000 loss 0.0315 0.0396s/step
+seed 3 step 20000 loss 0.0301 0.0396s/step
+seed 3 step 22000 loss 0.0312 0.0396s/step
+seed 3 step 24000 loss 0.0302 0.0396s/step
+seed 3 step 26000 loss 0.0312 0.0396s/step
+seed 3 step 28000 loss 0.0302 0.0396s/step
+seed 3 step 30000 loss 0.0303 0.0396s/step
+seed 3 step 32000 loss 0.0302 0.0396s/step
+seed 3 step 34000 loss 0.0305 0.0395s/step
+seed 3 step 36000 loss 0.0304 0.0395s/step
+seed 3 step 38000 loss 0.0306 0.0396s/step
+seed 3 step 40000 loss 0.0304 0.0395s/step
+seed 3 step 42000 loss 0.0301 0.0395s/step
+seed 3 step 44000 loss 0.0297 0.0396s/step
+seed 3 step 46000 loss 0.0302 0.0396s/step
+seed 3 step 48000 loss 0.0302 0.0396s/step
+seed 3 step 50000 loss 0.0300 0.0396s/step
+seed 3 step 52000 loss 0.0304 0.0395s/step
+seed 3 step 54000 loss 0.0296 0.0396s/step
+seed 3 step 56000 loss 0.0297 0.0396s/step
+seed 3 step 58000 loss 0.0302 0.0395s/step
+seed 3 step 60000 loss 0.0285 0.0396s/step
+seed 3 step 62000 loss 0.0303 0.0395s/step
+seed 3 step 64000 loss 0.0304 0.0395s/step
+seed 3 step 66000 loss 0.0299 0.0396s/step
+seed 3 step 68000 loss 0.0300 0.0395s/step
+seed 3 step 70000 loss 0.0301 0.0396s/step
+seed 3 step 72000 loss 0.0308 0.0396s/step
+seed 3 step 74000 loss 0.0287 0.0395s/step
+seed 3 step 76000 loss 0.0296 0.0396s/step
+seed 3 step 78000 loss 0.0293 0.0395s/step
+seed 3 step 80000 loss 0.0296 0.0396s/step
+done C:\Users\user\Desktop\genai\checkpoints\ddpm_s3 step 80000
+
+===== [32/145] Sample sep_eta0_ema_80k  (2026-11-18 20:04:49)
+sep_eta0_ema_80k source 2 (model seed 2, bank 2002000): 73s
+sep_eta0_ema_80k source 3 (model seed 3, bank 2003000): 69s
+
+===== [33/145] Classifier ddpm_sep_eta0_ema_80k seed 0  (2026-11-18 20:07:19)
+ddpm_sep_eta0_ema_80k seed 0: test acc 0.2595 (chance 0.25) jpeg 0.2574 blur1 0.2596 final train acc 0.978 (58s)
+
+===== [34/145] Classifier ddpm_sep_eta0_ema_80k seed 1  (2026-11-18 20:08:25)
+ddpm_sep_eta0_ema_80k seed 1: test acc 0.2527 (chance 0.25) jpeg 0.2537 blur1 0.2571 final train acc 0.974 (58s)
+
+===== [35/145] Classifier ddpm_sep_eta0_ema_80k seed 2  (2026-11-18 20:09:31)
+ddpm_sep_eta0_ema_80k seed 2: test acc 0.2596 (chance 0.25) jpeg 0.2569 blur1 0.2577 final train acc 0.984 (58s)
+
+===== [36/145] Spectral baseline ddpm_sep_eta0_ema_80k  (2026-11-18 20:10:37)
+spectral ddpm_sep_eta0_ema_80k: test 0.2569 (C=0.0001, val 0.2700)
+
+===== [37/145] Generator checks ddpm_sep_eta0_ema_80k  (2026-11-18 20:11:07)
+ddpm_sep_eta0_ema_80k source 0: FID 18.77
+ddpm_sep_eta0_ema_80k source 1: FID 19.86
+ddpm_sep_eta0_ema_80k source 2: FID 19.17
+ddpm_sep_eta0_ema_80k source 3: FID 18.71
+ddpm_sep_eta0_ema_80k: SSCD 0.186 repro 0.000 MAE 0.2840
+
+===== [38/145] Sample shared_eta0_ema_80k  (2026-11-18 20:12:56)
+shared_eta0_ema_80k source 2 (model seed 2, bank 1000000): 72s
+shared_eta0_ema_80k source 3 (model seed 3, bank 1000000): 69s
+
+===== [39/145] Classifier ddpm_shared_eta0_ema_80k seed 0  (2026-11-18 20:15:23)
+ddpm_shared_eta0_ema_80k seed 0: test acc 0.2964 (chance 0.25) jpeg 0.2961 blur1 0.2918 final train acc 0.304 (58s)
+
+===== [40/145] Classifier ddpm_shared_eta0_ema_80k seed 1  (2026-11-18 20:16:29)
+ddpm_shared_eta0_ema_80k seed 1: test acc 0.2958 (chance 0.25) jpeg 0.2924 blur1 0.2906 final train acc 0.304 (58s)
+
+===== [41/145] Classifier ddpm_shared_eta0_ema_80k seed 2  (2026-11-18 20:17:35)
+ddpm_shared_eta0_ema_80k seed 2: test acc 0.2938 (chance 0.25) jpeg 0.2944 blur1 0.2941 final train acc 0.302 (58s)
+
+===== [42/145] Spectral baseline ddpm_shared_eta0_ema_80k  (2026-11-18 20:18:41)
+spectral ddpm_shared_eta0_ema_80k: test 0.2600 (C=0.1, val 0.2731)
+
+===== [43/145] Generator checks ddpm_shared_eta0_ema_80k  (2026-11-18 20:19:11)
+ddpm_shared_eta0_ema_80k source 0: FID 19.41
+ddpm_shared_eta0_ema_80k source 1: FID 19.90
+ddpm_shared_eta0_ema_80k source 2: FID 19.67
+ddpm_shared_eta0_ema_80k source 3: FID 19.28
+ddpm_shared_eta0_ema_80k: SSCD 0.844 repro 0.966 MAE 0.0263
+
+===== [44/145] Update results table and plots  (2026-11-18 20:20:59)
+summary written: 7 conditions
+
+===== [45/145] Sample sep_eta1_ema_80k  (2026-11-18 20:21:08)
+sep_eta1_ema_80k source 0 (model seed 0, bank 2000000): 72s
+sep_eta1_ema_80k source 1 (model seed 1, bank 2001000): 69s
+sep_eta1_ema_80k source 2 (model seed 2, bank 2002000): 69s
+sep_eta1_ema_80k source 3 (model seed 3, bank 2003000): 69s
+
+===== [46/145] Classifier ddpm_sep_eta1_ema_80k seed 0  (2026-11-18 20:25:54)
+ddpm_sep_eta1_ema_80k seed 0: test acc 0.2624 (chance 0.25) jpeg 0.2600 blur1 0.2606 final train acc 0.969 (58s)
+
+===== [47/145] Classifier ddpm_sep_eta1_ema_80k seed 1  (2026-11-18 20:27:00)
+ddpm_sep_eta1_ema_80k seed 1: test acc 0.2599 (chance 0.25) jpeg 0.2594 blur1 0.2539 final train acc 0.968 (58s)
+
+===== [48/145] Classifier ddpm_sep_eta1_ema_80k seed 2  (2026-11-18 20:28:06)
+ddpm_sep_eta1_ema_80k seed 2: test acc 0.2679 (chance 0.25) jpeg 0.2601 blur1 0.2590 final train acc 0.973 (58s)
+
+===== [49/145] Spectral baseline ddpm_sep_eta1_ema_80k  (2026-11-18 20:29:12)
+spectral ddpm_sep_eta1_ema_80k: test 0.2625 (C=0.001, val 0.2662)
+
+===== [50/145] Generator checks ddpm_sep_eta1_ema_80k  (2026-11-18 20:29:42)
+ddpm_sep_eta1_ema_80k: SSCD 0.185 repro 0.000 MAE 0.2734
+
+===== [51/145] Sample shared_eta1_ema_80k  (2026-11-18 20:30:12)
+shared_eta1_ema_80k source 0 (model seed 0, bank 1000000): 72s
+shared_eta1_ema_80k source 1 (model seed 1, bank 1000000): 69s
+shared_eta1_ema_80k source 2 (model seed 2, bank 1000000): 69s
+shared_eta1_ema_80k source 3 (model seed 3, bank 1000000): 69s
+
+===== [52/145] Classifier ddpm_shared_eta1_ema_80k seed 0  (2026-11-18 20:34:58)
+ddpm_shared_eta1_ema_80k seed 0: test acc 0.2875 (chance 0.25) jpeg 0.2868 blur1 0.2893 final train acc 0.296 (58s)
+
+===== [53/145] Classifier ddpm_shared_eta1_ema_80k seed 1  (2026-11-18 20:36:04)
+ddpm_shared_eta1_ema_80k seed 1: test acc 0.2911 (chance 0.25) jpeg 0.2885 blur1 0.2856 final train acc 0.297 (58s)
+
+===== [54/145] Classifier ddpm_shared_eta1_ema_80k seed 2  (2026-11-18 20:37:10)
+ddpm_shared_eta1_ema_80k seed 2: test acc 0.2901 (chance 0.25) jpeg 0.2908 blur1 0.2890 final train acc 0.296 (58s)
+
+===== [55/145] Spectral baseline ddpm_shared_eta1_ema_80k  (2026-11-18 20:38:16)
+spectral ddpm_shared_eta1_ema_80k: test 0.2642 (C=0.1, val 0.2581)
+
+===== [56/145] Generator checks ddpm_shared_eta1_ema_80k  (2026-11-18 20:38:49)
+ddpm_shared_eta1_ema_80k: SSCD 0.786 repro 0.908 MAE 0.0281
+
+===== [57/145] Update results table and plots  (2026-11-18 20:39:19)
+summary written: 9 conditions
+
+===== [58/145] Sample sep_eta0_raw_80k  (2026-11-18 20:39:28)
+sep_eta0_raw_80k source 0 (model seed 0, bank 2000000): 72s
+sep_eta0_raw_80k source 1 (model seed 1, bank 2001000): 69s
+sep_eta0_raw_80k source 2 (model seed 2, bank 2002000): 69s
+sep_eta0_raw_80k source 3 (model seed 3, bank 2003000): 69s
+
+===== [59/145] Classifier ddpm_sep_eta0_raw_80k seed 0  (2026-11-18 20:44:14)
+ddpm_sep_eta0_raw_80k seed 0: test acc 0.8056 (chance 0.25) jpeg 0.4500 blur1 0.3575 final train acc 1.000 (58s)
+
+===== [60/145] Classifier ddpm_sep_eta0_raw_80k seed 1  (2026-11-18 20:45:20)
+ddpm_sep_eta0_raw_80k seed 1: test acc 0.8291 (chance 0.25) jpeg 0.4379 blur1 0.3992 final train acc 1.000 (58s)
+
+===== [61/145] Classifier ddpm_sep_eta0_raw_80k seed 2  (2026-11-18 20:46:26)
+ddpm_sep_eta0_raw_80k seed 2: test acc 0.7966 (chance 0.25) jpeg 0.4485 blur1 0.3770 final train acc 1.000 (58s)
+
+===== [62/145] Spectral baseline ddpm_sep_eta0_raw_80k  (2026-11-18 20:47:32)
+spectral ddpm_sep_eta0_raw_80k: test 0.5030 (C=0.001, val 0.4997)
+
+===== [63/145] Generator checks ddpm_sep_eta0_raw_80k  (2026-11-18 20:48:05)
+ddpm_sep_eta0_raw_80k source 0: FID 27.45
+ddpm_sep_eta0_raw_80k source 1: FID 26.97
+ddpm_sep_eta0_raw_80k source 2: FID 25.20
+ddpm_sep_eta0_raw_80k source 3: FID 34.41
+ddpm_sep_eta0_raw_80k: SSCD 0.193 repro 0.000 MAE 0.2671
+
+===== [64/145] Sample shared_eta0_raw_80k  (2026-11-18 20:49:53)
+shared_eta0_raw_80k source 0 (model seed 0, bank 1000000): 72s
+shared_eta0_raw_80k source 1 (model seed 1, bank 1000000): 69s
+shared_eta0_raw_80k source 2 (model seed 2, bank 1000000): 69s
+shared_eta0_raw_80k source 3 (model seed 3, bank 1000000): 69s
+
+===== [65/145] Classifier ddpm_shared_eta0_raw_80k seed 0  (2026-11-18 20:54:39)
+ddpm_shared_eta0_raw_80k seed 0: test acc 0.8270 (chance 0.25) jpeg 0.4447 blur1 0.3824 final train acc 1.000 (58s)
+
+===== [66/145] Classifier ddpm_shared_eta0_raw_80k seed 1  (2026-11-18 20:55:45)
+ddpm_shared_eta0_raw_80k seed 1: test acc 0.8369 (chance 0.25) jpeg 0.4594 blur1 0.3850 final train acc 1.000 (58s)
+
+===== [67/145] Classifier ddpm_shared_eta0_raw_80k seed 2  (2026-11-18 20:56:51)
+ddpm_shared_eta0_raw_80k seed 2: test acc 0.8409 (chance 0.25) jpeg 0.4512 blur1 0.3837 final train acc 1.000 (58s)
+
+===== [68/145] Spectral baseline ddpm_shared_eta0_raw_80k  (2026-11-18 20:57:57)
+spectral ddpm_shared_eta0_raw_80k: test 0.5115 (C=0.0001, val 0.5012)
+
+===== [69/145] Generator checks ddpm_shared_eta0_raw_80k  (2026-11-18 20:58:31)
+ddpm_shared_eta0_raw_80k: SSCD 0.663 repro 0.728 MAE 0.0799
+
+===== [70/145] Update results table and plots  (2026-11-18 20:59:01)
+summary written: 11 conditions
+
+===== [71/145] Sample bank_eta0_ema_80k  (2026-11-18 20:59:10)
+bank_eta0_ema_80k source 0 (model seed 0, bank 3000000): 72s
+bank_eta0_ema_80k source 1 (model seed 0, bank 3001000): 69s
+bank_eta0_ema_80k source 2 (model seed 0, bank 3002000): 69s
+bank_eta0_ema_80k source 3 (model seed 0, bank 3003000): 69s
+
+===== [72/145] Classifier ddpm_bank_eta0_ema_80k seed 0  (2026-11-18 21:03:55)
+ddpm_bank_eta0_ema_80k seed 0: test acc 0.2517 (chance 0.25) jpeg 0.2511 blur1 0.2476 final train acc 0.972 (58s)
+
+===== [73/145] Classifier ddpm_bank_eta0_ema_80k seed 1  (2026-11-18 21:05:01)
+ddpm_bank_eta0_ema_80k seed 1: test acc 0.2489 (chance 0.25) jpeg 0.2500 blur1 0.2505 final train acc 0.972 (58s)
+
+===== [74/145] Classifier ddpm_bank_eta0_ema_80k seed 2  (2026-11-18 21:06:07)
+ddpm_bank_eta0_ema_80k seed 2: test acc 0.2410 (chance 0.25) jpeg 0.2430 blur1 0.2354 final train acc 0.978 (58s)
+
+===== [75/145] Spectral baseline ddpm_bank_eta0_ema_80k  (2026-11-18 21:07:13)
+spectral ddpm_bank_eta0_ema_80k: test 0.2496 (C=0.0001, val 0.2500)
+
+===== [76/145] Update results table and plots  (2026-11-18 21:07:38)
+summary written: 12 conditions
+
+===== [77/145] Sample sep_eta0_ema_20k  (2026-11-18 21:07:47)
+sep_eta0_ema_20k source 0 (model seed 0, bank 2000000): 72s
+sep_eta0_ema_20k source 1 (model seed 1, bank 2001000): 69s
+sep_eta0_ema_20k source 2 (model seed 2, bank 2002000): 69s
+sep_eta0_ema_20k source 3 (model seed 3, bank 2003000): 69s
+
+===== [78/145] Classifier ddpm_sep_eta0_ema_20k seed 0  (2026-11-18 21:12:32)
+ddpm_sep_eta0_ema_20k seed 0: test acc 0.2541 (chance 0.25) jpeg 0.2450 blur1 0.2517 final train acc 0.986 (58s)
+
+===== [79/145] Classifier ddpm_sep_eta0_ema_20k seed 1  (2026-11-18 21:13:38)
+ddpm_sep_eta0_ema_20k seed 1: test acc 0.2610 (chance 0.25) jpeg 0.2647 blur1 0.2619 final train acc 0.971 (58s)
+
+===== [80/145] Classifier ddpm_sep_eta0_ema_20k seed 2  (2026-11-18 21:14:44)
+ddpm_sep_eta0_ema_20k seed 2: test acc 0.2630 (chance 0.25) jpeg 0.2650 blur1 0.2634 final train acc 0.978 (58s)
+
+===== [81/145] Spectral baseline ddpm_sep_eta0_ema_20k  (2026-11-18 21:15:50)
+spectral ddpm_sep_eta0_ema_20k: test 0.2581 (C=0.0001, val 0.2497)
+
+===== [82/145] Generator checks ddpm_sep_eta0_ema_20k  (2026-11-18 21:16:15)
+ddpm_sep_eta0_ema_20k source 0: FID 32.86
+ddpm_sep_eta0_ema_20k source 1: FID 34.46
+ddpm_sep_eta0_ema_20k source 2: FID 33.82
+ddpm_sep_eta0_ema_20k source 3: FID 34.02
+ddpm_sep_eta0_ema_20k: SSCD 0.210 repro 0.000 MAE 0.2567
+
+===== [83/145] Sample shared_eta0_ema_20k  (2026-11-18 21:18:03)
+shared_eta0_ema_20k source 0 (model seed 0, bank 1000000): 72s
+shared_eta0_ema_20k source 1 (model seed 1, bank 1000000): 69s
+shared_eta0_ema_20k source 2 (model seed 2, bank 1000000): 69s
+shared_eta0_ema_20k source 3 (model seed 3, bank 1000000): 69s
+
+===== [84/145] Classifier ddpm_shared_eta0_ema_20k seed 0  (2026-11-18 21:22:48)
+ddpm_shared_eta0_ema_20k seed 0: test acc 0.2775 (chance 0.25) jpeg 0.2785 blur1 0.2751 final train acc 0.280 (58s)
+
+===== [85/145] Classifier ddpm_shared_eta0_ema_20k seed 1  (2026-11-18 21:23:54)
+ddpm_shared_eta0_ema_20k seed 1: test acc 0.2790 (chance 0.25) jpeg 0.2781 blur1 0.2766 final train acc 0.282 (58s)
+
+===== [86/145] Classifier ddpm_shared_eta0_ema_20k seed 2  (2026-11-18 21:25:00)
+ddpm_shared_eta0_ema_20k seed 2: test acc 0.2760 (chance 0.25) jpeg 0.2745 blur1 0.2762 final train acc 0.284 (58s)
+
+===== [87/145] Spectral baseline ddpm_shared_eta0_ema_20k  (2026-11-18 21:26:07)
+spectral ddpm_shared_eta0_ema_20k: test 0.2525 (C=0.01, val 0.2634)
+
+===== [88/145] Generator checks ddpm_shared_eta0_ema_20k  (2026-11-18 21:26:34)
+ddpm_shared_eta0_ema_20k: SSCD 0.877 repro 0.992 MAE 0.0238
+
+===== [89/145] Sample sep_eta0_ema_40k  (2026-11-18 21:27:04)
+sep_eta0_ema_40k source 0 (model seed 0, bank 2000000): 72s
+sep_eta0_ema_40k source 1 (model seed 1, bank 2001000): 69s
+sep_eta0_ema_40k source 2 (model seed 2, bank 2002000): 69s
+sep_eta0_ema_40k source 3 (model seed 3, bank 2003000): 69s
+
+===== [90/145] Classifier ddpm_sep_eta0_ema_40k seed 0  (2026-11-18 21:31:49)
+ddpm_sep_eta0_ema_40k seed 0: test acc 0.2470 (chance 0.25) jpeg 0.2444 blur1 0.2479 final train acc 0.975 (58s)
+
+===== [91/145] Classifier ddpm_sep_eta0_ema_40k seed 1  (2026-11-18 21:32:56)
+ddpm_sep_eta0_ema_40k seed 1: test acc 0.2642 (chance 0.25) jpeg 0.2617 blur1 0.2641 final train acc 0.970 (58s)
+
+===== [92/145] Classifier ddpm_sep_eta0_ema_40k seed 2  (2026-11-18 21:34:02)
+ddpm_sep_eta0_ema_40k seed 2: test acc 0.2480 (chance 0.25) jpeg 0.2524 blur1 0.2519 final train acc 0.981 (58s)
+
+===== [93/145] Spectral baseline ddpm_sep_eta0_ema_40k  (2026-11-18 21:35:08)
+spectral ddpm_sep_eta0_ema_40k: test 0.2465 (C=0.0001, val 0.2597)
+
+===== [94/145] Generator checks ddpm_sep_eta0_ema_40k  (2026-11-18 21:35:35)
+ddpm_sep_eta0_ema_40k source 0: FID 24.25
+ddpm_sep_eta0_ema_40k source 1: FID 25.68
+ddpm_sep_eta0_ema_40k source 2: FID 24.98
+ddpm_sep_eta0_ema_40k source 3: FID 25.39
+ddpm_sep_eta0_ema_40k: SSCD 0.194 repro 0.000 MAE 0.2746
+
+===== [95/145] Sample shared_eta0_ema_40k  (2026-11-18 21:37:23)
+shared_eta0_ema_40k source 0 (model seed 0, bank 1000000): 72s
+shared_eta0_ema_40k source 1 (model seed 1, bank 1000000): 69s
+shared_eta0_ema_40k source 2 (model seed 2, bank 1000000): 69s
+shared_eta0_ema_40k source 3 (model seed 3, bank 1000000): 69s
+
+===== [96/145] Classifier ddpm_shared_eta0_ema_40k seed 0  (2026-11-18 21:42:09)
+ddpm_shared_eta0_ema_40k seed 0: test acc 0.2820 (chance 0.25) jpeg 0.2820 blur1 0.2776 final train acc 0.287 (58s)
+
+===== [97/145] Classifier ddpm_shared_eta0_ema_40k seed 1  (2026-11-18 21:43:15)
+ddpm_shared_eta0_ema_40k seed 1: test acc 0.2816 (chance 0.25) jpeg 0.2820 blur1 0.2807 final train acc 0.283 (58s)
+
+===== [98/145] Classifier ddpm_shared_eta0_ema_40k seed 2  (2026-11-18 21:44:21)
+ddpm_shared_eta0_ema_40k seed 2: test acc 0.2846 (chance 0.25) jpeg 0.2794 blur1 0.2779 final train acc 0.286 (58s)
+
+===== [99/145] Spectral baseline ddpm_shared_eta0_ema_40k  (2026-11-18 21:45:27)
+spectral ddpm_shared_eta0_ema_40k: test 0.2637 (C=0.0001, val 0.2672)
+
+===== [100/145] Generator checks ddpm_shared_eta0_ema_40k  (2026-11-18 21:45:54)
+ddpm_shared_eta0_ema_40k: SSCD 0.862 repro 0.983 MAE 0.0255
+
+===== [101/145] Update results table and plots  (2026-11-18 21:46:24)
+summary written: 16 conditions
+
+===== [102/145] Train DDPM seed 0 to 160k steps  (2026-11-18 21:46:33)
+resumed seed 0 at step 80000
+seed 0 step 82000 loss 0.0297 0.0477s/step
+seed 0 step 84000 loss 0.0294 0.0476s/step
+seed 0 step 86000 loss 0.0294 0.0477s/step
+seed 0 step 88000 loss 0.0299 0.0477s/step
+seed 0 step 90000 loss 0.0291 0.0477s/step
+seed 0 step 92000 loss 0.0302 0.0477s/step
+seed 0 step 94000 loss 0.0298 0.0477s/step
+seed 0 step 96000 loss 0.0295 0.0477s/step
+seed 0 step 98000 loss 0.0289 0.0477s/step
+seed 0 step 100000 loss 0.0290 0.0477s/step
+seed 0 step 102000 loss 0.0300 0.0477s/step
+seed 0 step 104000 loss 0.0282 0.0480s/step
+seed 0 step 106000 loss 0.0299 0.0478s/step
+seed 0 step 108000 loss 0.0291 0.0478s/step
+seed 0 step 110000 loss 0.0290 0.0477s/step
+seed 0 step 112000 loss 0.0289 0.0477s/step
+seed 0 step 114000 loss 0.0290 0.0478s/step
+seed 0 step 116000 loss 0.0292 0.0478s/step
+seed 0 step 118000 loss 0.0291 0.0478s/step
+seed 0 step 120000 loss 0.0293 0.0478s/step
+seed 0 step 122000 loss 0.0303 0.0478s/step
+seed 0 step 124000 loss 0.0300 0.0477s/step
+seed 0 step 126000 loss 0.0292 0.0478s/step
+seed 0 step 128000 loss 0.0290 0.0478s/step
+seed 0 step 130000 loss 0.0290 0.0478s/step
+seed 0 step 132000 loss 0.0302 0.0478s/step
+seed 0 step 134000 loss 0.0289 0.0477s/step
+seed 0 step 136000 loss 0.0294 0.0477s/step
+seed 0 step 138000 loss 0.0283 0.0479s/step
+seed 0 step 140000 loss 0.0292 0.0478s/step
+seed 0 step 142000 loss 0.0290 0.0478s/step
+seed 0 step 144000 loss 0.0308 0.0478s/step
+seed 0 step 146000 loss 0.0291 0.0478s/step
+seed 0 step 148000 loss 0.0295 0.0477s/step
+seed 0 step 150000 loss 0.0294 0.0478s/step
+seed 0 step 152000 loss 0.0298 0.0478s/step
+seed 0 step 154000 loss 0.0291 0.0478s/step
+seed 0 step 156000 loss 0.0285 0.0478s/step
+seed 0 step 158000 loss 0.0296 0.0477s/step
+seed 0 step 160000 loss 0.0294 0.0479s/step
+done C:\Users\user\Desktop\genai\checkpoints\ddpm_s0 step 160000
+
+===== [103/145] Train DDPM seed 1 to 160k steps  (2026-11-18 22:50:29)
+resumed seed 1 at step 80000
+seed 1 step 82000 loss 0.0289 0.0478s/step
+seed 1 step 84000 loss 0.0294 0.0477s/step
+seed 1 step 86000 loss 0.0307 0.0478s/step
+seed 1 step 88000 loss 0.0286 0.0478s/step
+seed 1 step 90000 loss 0.0302 0.0479s/step
+seed 1 step 92000 loss 0.0291 0.0479s/step
+seed 1 step 94000 loss 0.0303 0.0478s/step
+seed 1 step 96000 loss 0.0308 0.0478s/step
+seed 1 step 98000 loss 0.0295 0.0479s/step
+seed 1 step 100000 loss 0.0303 0.0479s/step
+seed 1 step 102000 loss 0.0295 0.0479s/step
+seed 1 step 104000 loss 0.0300 0.0477s/step
+seed 1 step 106000 loss 0.0285 0.0478s/step
+seed 1 step 108000 loss 0.0300 0.0479s/step
+seed 1 step 110000 loss 0.0289 0.0479s/step
+seed 1 step 112000 loss 0.0294 0.0479s/step
+seed 1 step 114000 loss 0.0289 0.0479s/step
+seed 1 step 116000 loss 0.0294 0.0479s/step
+seed 1 step 118000 loss 0.0292 0.0480s/step
+seed 1 step 120000 loss 0.0299 0.0478s/step
+seed 1 step 122000 loss 0.0301 0.0480s/step
+seed 1 step 124000 loss 0.0292 0.0480s/step
+seed 1 step 126000 loss 0.0302 0.0480s/step
+seed 1 step 128000 loss 0.0302 0.0479s/step
+seed 1 step 130000 loss 0.0291 0.0480s/step
+seed 1 step 132000 loss 0.0290 0.0479s/step
+seed 1 step 134000 loss 0.0288 0.0478s/step
+seed 1 step 136000 loss 0.0290 0.0479s/step
+seed 1 step 138000 loss 0.0287 0.0478s/step
+seed 1 step 140000 loss 0.0290 0.0478s/step
+seed 1 step 142000 loss 0.0291 0.0479s/step
+seed 1 step 144000 loss 0.0287 0.0479s/step
+seed 1 step 146000 loss 0.0295 0.0479s/step
+seed 1 step 148000 loss 0.0292 0.0478s/step
+seed 1 step 150000 loss 0.0290 0.0478s/step
+seed 1 step 152000 loss 0.0292 0.0478s/step
+seed 1 step 154000 loss 0.0297 0.0479s/step
+seed 1 step 156000 loss 0.0292 0.0478s/step
+seed 1 step 158000 loss 0.0288 0.0479s/step
+seed 1 step 160000 loss 0.0279 0.0507s/step
+done C:\Users\user\Desktop\genai\checkpoints\ddpm_s1 step 160000
+
+===== [104/145] Train DDPM seed 2 to 160k steps  (2026-11-18 23:54:35)
+resumed seed 2 at step 80000
+seed 2 step 82000 loss 0.0285 0.0500s/step
+seed 2 step 84000 loss 0.0304 0.0500s/step
+seed 2 step 86000 loss 0.0301 0.0500s/step
+seed 2 step 88000 loss 0.0294 0.0500s/step
+seed 2 step 90000 loss 0.0303 0.0500s/step
+seed 2 step 92000 loss 0.0293 0.0500s/step
+seed 2 step 94000 loss 0.0292 0.0500s/step
+seed 2 step 96000 loss 0.0286 0.0500s/step
+seed 2 step 98000 loss 0.0288 0.0500s/step
+seed 2 step 100000 loss 0.0299 0.0500s/step
+seed 2 step 102000 loss 0.0285 0.0500s/step
+seed 2 step 104000 loss 0.0303 0.0500s/step
+seed 2 step 106000 loss 0.0297 0.0500s/step
+seed 2 step 108000 loss 0.0290 0.0500s/step
+seed 2 step 110000 loss 0.0308 0.0500s/step
+seed 2 step 112000 loss 0.0299 0.0500s/step
+seed 2 step 114000 loss 0.0304 0.0500s/step
+seed 2 step 116000 loss 0.0293 0.0500s/step
+seed 2 step 118000 loss 0.0298 0.0500s/step
+seed 2 step 120000 loss 0.0296 0.0500s/step
+seed 2 step 122000 loss 0.0302 0.0500s/step
+seed 2 step 124000 loss 0.0287 0.0500s/step
+seed 2 step 126000 loss 0.0296 0.0485s/step
+seed 2 step 128000 loss 0.0290 0.0485s/step
+seed 2 step 130000 loss 0.0290 0.0484s/step
+seed 2 step 132000 loss 0.0295 0.0485s/step
+seed 2 step 134000 loss 0.0297 0.0484s/step
+seed 2 step 136000 loss 0.0293 0.0485s/step
+seed 2 step 138000 loss 0.0301 0.0484s/step
+seed 2 step 140000 loss 0.0286 0.0484s/step
+seed 2 step 142000 loss 0.0294 0.0485s/step
+seed 2 step 144000 loss 0.0291 0.0484s/step
+seed 2 step 146000 loss 0.0298 0.0484s/step
+seed 2 step 148000 loss 0.0293 0.0486s/step
+seed 2 step 150000 loss 0.0278 0.0485s/step
+seed 2 step 152000 loss 0.0285 0.0485s/step
+seed 2 step 154000 loss 0.0286 0.0485s/step
+seed 2 step 156000 loss 0.0289 0.0486s/step
+seed 2 step 158000 loss 0.0291 0.0484s/step
+seed 2 step 160000 loss 0.0289 0.0484s/step
+done C:\Users\user\Desktop\genai\checkpoints\ddpm_s2 step 160000
+
+===== [105/145] Train DDPM seed 3 to 160k steps  (2026-11-19 01:00:37)
+resumed seed 3 at step 80000
+seed 3 step 82000 loss 0.0304 0.0485s/step
+seed 3 step 84000 loss 0.0282 0.0485s/step
+seed 3 step 86000 loss 0.0299 0.0486s/step
+seed 3 step 88000 loss 0.0302 0.0484s/step
+seed 3 step 90000 loss 0.0289 0.0485s/step
+seed 3 step 92000 loss 0.0290 0.0486s/step
+seed 3 step 94000 loss 0.0285 0.0486s/step
+seed 3 step 96000 loss 0.0296 0.0484s/step
+seed 3 step 98000 loss 0.0281 0.0512s/step
+seed 3 step 100000 loss 0.0301 0.0487s/step
+seed 3 step 102000 loss 0.0290 0.0500s/step
+seed 3 step 104000 loss 0.0297 0.0500s/step
+seed 3 step 106000 loss 0.0307 0.0528s/step
+seed 3 step 108000 loss 0.0300 0.0500s/step
+seed 3 step 110000 loss 0.0292 0.0500s/step
+seed 3 step 112000 loss 0.0299 0.0500s/step
+seed 3 step 114000 loss 0.0293 0.0500s/step
+seed 3 step 116000 loss 0.0286 0.0500s/step
+seed 3 step 118000 loss 0.0298 0.0500s/step
+seed 3 step 120000 loss 0.0295 0.0500s/step
+seed 3 step 122000 loss 0.0287 0.0501s/step
+seed 3 step 124000 loss 0.0303 0.0500s/step
+seed 3 step 126000 loss 0.0297 0.0500s/step
+seed 3 step 128000 loss 0.0291 0.0500s/step
+seed 3 step 130000 loss 0.0294 0.0500s/step
+seed 3 step 132000 loss 0.0287 0.0489s/step
+seed 3 step 134000 loss 0.0295 0.0478s/step
+seed 3 step 136000 loss 0.0290 0.0478s/step
+seed 3 step 138000 loss 0.0294 0.0477s/step
+seed 3 step 140000 loss 0.0291 0.0478s/step
+seed 3 step 142000 loss 0.0292 0.0478s/step
+seed 3 step 144000 loss 0.0288 0.0477s/step
+seed 3 step 146000 loss 0.0298 0.0478s/step
+seed 3 step 148000 loss 0.0299 0.0478s/step
+seed 3 step 150000 loss 0.0296 0.0476s/step
+seed 3 step 152000 loss 0.0293 0.0476s/step
+seed 3 step 154000 loss 0.0293 0.0478s/step
+seed 3 step 156000 loss 0.0301 0.0477s/step
+seed 3 step 158000 loss 0.0291 0.0478s/step
+seed 3 step 160000 loss 0.0299 0.0476s/step
+done C:\Users\user\Desktop\genai\checkpoints\ddpm_s3 step 160000
+
+===== [106/145] Sample sep_eta0_ema_160k  (2026-11-19 02:06:07)
+sep_eta0_ema_160k source 0 (model seed 0, bank 2000000): 72s
+sep_eta0_ema_160k source 1 (model seed 1, bank 2001000): 69s
+sep_eta0_ema_160k source 2 (model seed 2, bank 2002000): 69s
+sep_eta0_ema_160k source 3 (model seed 3, bank 2003000): 69s
+
+===== [107/145] Classifier ddpm_sep_eta0_ema_160k seed 0  (2026-11-19 02:10:52)
+ddpm_sep_eta0_ema_160k seed 0: test acc 0.2532 (chance 0.25) jpeg 0.2534 blur1 0.2592 final train acc 0.978 (58s)
+
+===== [108/145] Classifier ddpm_sep_eta0_ema_160k seed 1  (2026-11-19 02:11:59)
+ddpm_sep_eta0_ema_160k seed 1: test acc 0.2652 (chance 0.25) jpeg 0.2624 blur1 0.2596 final train acc 0.978 (58s)
+
+===== [109/145] Classifier ddpm_sep_eta0_ema_160k seed 2  (2026-11-19 02:13:05)
+ddpm_sep_eta0_ema_160k seed 2: test acc 0.2624 (chance 0.25) jpeg 0.2575 blur1 0.2589 final train acc 0.975 (58s)
+
+===== [110/145] Spectral baseline ddpm_sep_eta0_ema_160k  (2026-11-19 02:14:11)
+spectral ddpm_sep_eta0_ema_160k: test 0.2491 (C=0.0001, val 0.2606)
+
+===== [111/145] Generator checks ddpm_sep_eta0_ema_160k  (2026-11-19 02:14:41)
+ddpm_sep_eta0_ema_160k source 0: FID 14.75
+ddpm_sep_eta0_ema_160k source 1: FID 15.46
+ddpm_sep_eta0_ema_160k source 2: FID 15.27
+ddpm_sep_eta0_ema_160k source 3: FID 14.53
+ddpm_sep_eta0_ema_160k: SSCD 0.180 repro 0.000 MAE 0.2839
+
+===== [112/145] Sample shared_eta0_ema_160k  (2026-11-19 02:16:29)
+shared_eta0_ema_160k source 0 (model seed 0, bank 1000000): 72s
+shared_eta0_ema_160k source 1 (model seed 1, bank 1000000): 69s
+shared_eta0_ema_160k source 2 (model seed 2, bank 1000000): 69s
+shared_eta0_ema_160k source 3 (model seed 3, bank 1000000): 69s
+
+===== [113/145] Classifier ddpm_shared_eta0_ema_160k seed 0  (2026-11-19 02:21:15)
+ddpm_shared_eta0_ema_160k seed 0: test acc 0.2910 (chance 0.25) jpeg 0.2924 blur1 0.2925 final train acc 0.305 (58s)
+
+===== [114/145] Classifier ddpm_shared_eta0_ema_160k seed 1  (2026-11-19 02:22:21)
+ddpm_shared_eta0_ema_160k seed 1: test acc 0.2941 (chance 0.25) jpeg 0.2924 blur1 0.2905 final train acc 0.299 (58s)
+
+===== [115/145] Classifier ddpm_shared_eta0_ema_160k seed 2  (2026-11-19 02:23:27)
+ddpm_shared_eta0_ema_160k seed 2: test acc 0.2926 (chance 0.25) jpeg 0.2881 blur1 0.2928 final train acc 0.296 (58s)
+
+===== [116/145] Spectral baseline ddpm_shared_eta0_ema_160k  (2026-11-19 02:24:33)
+spectral ddpm_shared_eta0_ema_160k: test 0.2525 (C=0.0001, val 0.2600)
+
+===== [117/145] Generator checks ddpm_shared_eta0_ema_160k  (2026-11-19 02:25:03)
+ddpm_shared_eta0_ema_160k source 0: FID 15.40
+ddpm_shared_eta0_ema_160k source 1: FID 15.70
+ddpm_shared_eta0_ema_160k source 2: FID 16.14
+ddpm_shared_eta0_ema_160k source 3: FID 15.29
+ddpm_shared_eta0_ema_160k: SSCD 0.810 repro 0.938 MAE 0.0281
+
+===== [118/145] Update results table and plots  (2026-11-19 02:26:51)
+summary written: 18 conditions
+
+===== [119/145] Sample sep_eta1_ema_160k  (2026-11-19 02:27:00)
+sep_eta1_ema_160k source 0 (model seed 0, bank 2000000): 72s
+sep_eta1_ema_160k source 1 (model seed 1, bank 2001000): 69s
+sep_eta1_ema_160k source 2 (model seed 2, bank 2002000): 69s
+sep_eta1_ema_160k source 3 (model seed 3, bank 2003000): 69s
+
+===== [120/145] Classifier ddpm_sep_eta1_ema_160k seed 0  (2026-11-19 02:31:46)
+ddpm_sep_eta1_ema_160k seed 0: test acc 0.2564 (chance 0.25) jpeg 0.2530 blur1 0.2595 final train acc 0.978 (58s)
+
+===== [121/145] Classifier ddpm_sep_eta1_ema_160k seed 1  (2026-11-19 02:32:52)
+ddpm_sep_eta1_ema_160k seed 1: test acc 0.2537 (chance 0.25) jpeg 0.2552 blur1 0.2529 final train acc 0.966 (58s)
+
+===== [122/145] Classifier ddpm_sep_eta1_ema_160k seed 2  (2026-11-19 02:33:58)
+ddpm_sep_eta1_ema_160k seed 2: test acc 0.2630 (chance 0.25) jpeg 0.2630 blur1 0.2659 final train acc 0.977 (58s)
+
+===== [123/145] Spectral baseline ddpm_sep_eta1_ema_160k  (2026-11-19 02:35:04)
+spectral ddpm_sep_eta1_ema_160k: test 0.2531 (C=0.0001, val 0.2506)
+
+===== [124/145] Generator checks ddpm_sep_eta1_ema_160k  (2026-11-19 02:35:34)
+ddpm_sep_eta1_ema_160k: SSCD 0.179 repro 0.000 MAE 0.2712
+
+===== [125/145] Sample shared_eta1_ema_160k  (2026-11-19 02:36:04)
+shared_eta1_ema_160k source 0 (model seed 0, bank 1000000): 72s
+shared_eta1_ema_160k source 1 (model seed 1, bank 1000000): 69s
+shared_eta1_ema_160k source 2 (model seed 2, bank 1000000): 69s
+shared_eta1_ema_160k source 3 (model seed 3, bank 1000000): 69s
+
+===== [126/145] Classifier ddpm_shared_eta1_ema_160k seed 0  (2026-11-19 02:40:50)
+ddpm_shared_eta1_ema_160k seed 0: test acc 0.2809 (chance 0.25) jpeg 0.2797 blur1 0.2785 final train acc 0.287 (58s)
+
+===== [127/145] Classifier ddpm_shared_eta1_ema_160k seed 1  (2026-11-19 02:41:56)
+ddpm_shared_eta1_ema_160k seed 1: test acc 0.2786 (chance 0.25) jpeg 0.2780 blur1 0.2796 final train acc 0.295 (58s)
+
+===== [128/145] Classifier ddpm_shared_eta1_ema_160k seed 2  (2026-11-19 02:43:02)
+ddpm_shared_eta1_ema_160k seed 2: test acc 0.2839 (chance 0.25) jpeg 0.2811 blur1 0.2777 final train acc 0.287 (58s)
+
+===== [129/145] Spectral baseline ddpm_shared_eta1_ema_160k  (2026-11-19 02:44:08)
+spectral ddpm_shared_eta1_ema_160k: test 0.2575 (C=0.0001, val 0.2594)
+
+===== [130/145] Generator checks ddpm_shared_eta1_ema_160k  (2026-11-19 02:44:41)
+ddpm_shared_eta1_ema_160k: SSCD 0.754 repro 0.862 MAE 0.0296
+
+===== [131/145] Update results table and plots  (2026-11-19 02:45:11)
+summary written: 20 conditions
+
+===== [132/145] Sample sep_eta0_raw_160k  (2026-11-19 02:45:20)
+sep_eta0_raw_160k source 0 (model seed 0, bank 2000000): 72s
+sep_eta0_raw_160k source 1 (model seed 1, bank 2001000): 69s
+sep_eta0_raw_160k source 2 (model seed 2, bank 2002000): 69s
+sep_eta0_raw_160k source 3 (model seed 3, bank 2003000): 69s
+
+===== [133/145] Classifier ddpm_sep_eta0_raw_160k seed 0  (2026-11-19 02:50:06)
+ddpm_sep_eta0_raw_160k seed 0: test acc 0.5806 (chance 0.25) jpeg 0.4020 blur1 0.3225 final train acc 1.000 (58s)
+
+===== [134/145] Classifier ddpm_sep_eta0_raw_160k seed 1  (2026-11-19 02:51:12)
+ddpm_sep_eta0_raw_160k seed 1: test acc 0.5540 (chance 0.25) jpeg 0.4089 blur1 0.3324 final train acc 1.000 (58s)
+
+===== [135/145] Classifier ddpm_sep_eta0_raw_160k seed 2  (2026-11-19 02:52:18)
+ddpm_sep_eta0_raw_160k seed 2: test acc 0.5721 (chance 0.25) jpeg 0.4271 blur1 0.3271 final train acc 1.000 (58s)
+
+===== [136/145] Spectral baseline ddpm_sep_eta0_raw_160k  (2026-11-19 02:53:24)
+spectral ddpm_sep_eta0_raw_160k: test 0.4465 (C=0.0001, val 0.4644)
+
+===== [137/145] Generator checks ddpm_sep_eta0_raw_160k  (2026-11-19 02:53:57)
+ddpm_sep_eta0_raw_160k source 0: FID 23.89
+ddpm_sep_eta0_raw_160k source 1: FID 22.47
+ddpm_sep_eta0_raw_160k source 2: FID 20.59
+ddpm_sep_eta0_raw_160k source 3: FID 25.36
+ddpm_sep_eta0_raw_160k: SSCD 0.182 repro 0.000 MAE 0.2766
+
+===== [138/145] Sample shared_eta0_raw_160k  (2026-11-19 02:55:46)
+shared_eta0_raw_160k source 0 (model seed 0, bank 1000000): 72s
+shared_eta0_raw_160k source 1 (model seed 1, bank 1000000): 69s
+shared_eta0_raw_160k source 2 (model seed 2, bank 1000000): 69s
+shared_eta0_raw_160k source 3 (model seed 3, bank 1000000): 69s
+
+===== [139/145] Classifier ddpm_shared_eta0_raw_160k seed 0  (2026-11-19 03:00:31)
+ddpm_shared_eta0_raw_160k seed 0: test acc 0.6530 (chance 0.25) jpeg 0.4270 blur1 0.3405 final train acc 0.999 (58s)
+
+===== [140/145] Classifier ddpm_shared_eta0_raw_160k seed 1  (2026-11-19 03:01:37)
+ddpm_shared_eta0_raw_160k seed 1: test acc 0.6494 (chance 0.25) jpeg 0.4373 blur1 0.3570 final train acc 0.999 (58s)
+
+===== [141/145] Classifier ddpm_shared_eta0_raw_160k seed 2  (2026-11-19 03:02:43)
+ddpm_shared_eta0_raw_160k seed 2: test acc 0.6392 (chance 0.25) jpeg 0.4466 blur1 0.3573 final train acc 0.999 (58s)
+
+===== [142/145] Spectral baseline ddpm_shared_eta0_raw_160k  (2026-11-19 03:03:49)
+spectral ddpm_shared_eta0_raw_160k: test 0.4559 (C=0.001, val 0.4547)
+
+===== [143/145] Generator checks ddpm_shared_eta0_raw_160k  (2026-11-19 03:04:23)
+ddpm_shared_eta0_raw_160k: SSCD 0.672 repro 0.753 MAE 0.0581
+
+===== [144/145] Update results table and plots  (2026-11-19 03:04:53)
+summary written: 22 conditions
+
+===== [145/145] Update results table and plots  (2026-11-19 03:05:02)
+summary written: 22 conditions
+########## pipeline finished 2026-11-19 03:05:11

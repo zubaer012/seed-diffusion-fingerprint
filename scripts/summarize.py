@@ -144,16 +144,20 @@ if rows:
 
     # does the fingerprint fade with training? accuracy, reproducibility and FID vs checkpoint
     fig, axs = plt.subplots(1, 3, figsize=(11, 3.2))
-    for proto, col in (("sep", "#4C72B0"), ("shared", "#C44E52")):
-        sub = df[df["key"].str.match(rf"ddpm_{proto}_eta0_ema_\d+k$")].copy()
+    for (proto, w), (col, ls) in {("sep", "ema"): ("#4C72B0", "-"), ("shared", "ema"): ("#C44E52", "-"),
+                                  ("sep", "raw"): ("#4C72B0", ":"), ("shared", "raw"): ("#C44E52", ":")}.items():
+        sub = df[df["key"].str.match(rf"ddpm_{proto}_eta0_{w}_\d+k$")].copy()
         if len(sub):
             sub["k"] = sub["key"].map(ckpt_k); sub = sub.sort_values("k")
-            axs[0].errorbar(sub["k"], 100 * sub["acc_mean"], yerr=100 * sub["acc_std"].fillna(0), marker="o", color=col, label=f"{proto} noise")
+            name = f"{proto} noise, {w.upper()}"
+            axs[0].errorbar(sub["k"], 100 * sub["acc_mean"], yerr=100 * sub["acc_std"].fillna(0), marker="o", ls=ls, color=col, label=name)
             if "repro_score" in sub and proto == "shared":
-                axs[1].plot(sub["k"], 100 * sub["repro_score"], marker="o", color=col, label="repro score (SSCD > 0.6)")
-                axs[1].plot(sub["k"], 100 * sub["sscd_mean"], marker="s", ls="--", color=col, label="mean SSCD x100")
+                ok = sub["repro_score"].notna()
+                axs[1].plot(sub["k"][ok], 100 * sub["repro_score"][ok], marker="o", ls=ls, color=col, label=f"repro score, {w.upper()}")
+                axs[1].plot(sub["k"][ok], 100 * sub["sscd_mean"][ok], marker="s", ls=ls, color="gray", label=f"mean SSCD x100, {w.upper()}")
             if "fid_mean" in sub:
-                axs[2].plot(sub["k"], sub["fid_mean"], marker="o", color=col, label=f"{proto} noise")
+                ok = sub["fid_mean"].notna()
+                axs[2].plot(sub["k"][ok], sub["fid_mean"][ok], marker="o", ls=ls, color=col, label=name)
     axs[0].axhline(25, color="k", ls="--", lw=0.8)
     axs[0].set_title("4-way attribution accuracy (%)", fontsize=8); axs[1].set_title("shared-noise reproducibility (%)", fontsize=8)
     axs[2].set_title("FID (mean of 4 models)", fontsize=8)

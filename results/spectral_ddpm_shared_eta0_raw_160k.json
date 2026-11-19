@@ -1,0 +1,29 @@
+{
+ "cond": "ddpm_shared_eta0_raw_160k",
+ "acc": 0.455875,
+ "best_C": 0.001,
+ "val_acc_by_C": {
+  "0.0001": 0.45,
+  "0.001": 0.4546875,
+  "0.01": 0.438125,
+  "0.1": 0.4359375,
+  "1.0": 0.4353125
+ },
+ "meta": {
+  "git_commit": "8046c2c-dirty",
+  "argv": [
+   "C:\\Users\\user\\Desktop\\genai\\scripts\\spectral.py",
+   "--cond",
+   "ddpm_shared_eta0_raw_160k"
+  ],
+  "config": {
+   "cond": "ddpm_shared_eta0_raw_160k",
+   "Cs": "0.0001,0.001,0.01,0.1,1"
+  },
+  "gpu": "NVIDIA GeForce RTX 5080",
+  "torch": "2.15.0+cu132",
+  "diffusers": "0.41.0",
+  "smoke": false,
+  "finished": "2026-11-19T03:04:22"
+ }
+}

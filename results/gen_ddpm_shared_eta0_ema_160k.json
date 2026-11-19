@@ -1,0 +1,65 @@
+{
+ "cond": "ddpm_shared_eta0_ema_160k",
+ "n_per_source": 10000,
+ "fid": {
+  "0": 15.398414405819949,
+  "1": 15.699066235169028,
+  "2": 16.137834705710986,
+  "3": 15.289064365214301
+ },
+ "fid_mean": 15.631094927978566,
+ "pairs": {
+  "0v1": {
+   "sscd_mean": 0.8114864230155945,
+   "repro_score": 0.9380999803543091,
+   "pixel_mae": 0.027416232973337173
+  },
+  "0v2": {
+   "sscd_mean": 0.8048261404037476,
+   "repro_score": 0.9284999966621399,
+   "pixel_mae": 0.029371989890933037
+  },
+  "0v3": {
+   "sscd_mean": 0.8144484162330627,
+   "repro_score": 0.9406999945640564,
+   "pixel_mae": 0.026938574388623238
+  },
+  "1v2": {
+   "sscd_mean": 0.8045886754989624,
+   "repro_score": 0.9329999685287476,
+   "pixel_mae": 0.029744818806648254
+  },
+  "1v3": {
+   "sscd_mean": 0.8125470280647278,
+   "repro_score": 0.9437999725341797,
+   "pixel_mae": 0.02709265612065792
+  },
+  "2v3": {
+   "sscd_mean": 0.8139780163764954,
+   "repro_score": 0.9419999718666077,
+   "pixel_mae": 0.0277780219912529
+  }
+ },
+ "sscd_mean": 0.8103124499320984,
+ "repro_score": 0.9376833140850067,
+ "pixel_mae": 0.02805704902857542,
+ "meta": {
+  "git_commit": "8046c2c-dirty",
+  "argv": [
+   "C:\\Users\\user\\Desktop\\genai\\scripts\\gen_checks.py",
+   "--cond",
+   "ddpm_shared_eta0_ema_160k",
+   "--fid"
+  ],
+  "config": {
+   "cond": "ddpm_shared_eta0_ema_160k",
+   "fid": true,
+   "no_sscd": false
+  },
+  "gpu": "NVIDIA GeForce RTX 5080",
+  "torch": "2.15.0+cu132",
+  "diffusers": "0.41.0",
+  "smoke": false,
+  "finished": "2026-11-19T02:26:48"
+ }
+}

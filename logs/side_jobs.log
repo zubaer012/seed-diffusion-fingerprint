@@ -1,0 +1,2 @@
+﻿spectral gan_sep: test 0.8618 (C=0.0001, val 0.8691)
+spectral gan_shared: test 0.8696 (C=0.001, val 0.8681)
