@@ -1,0 +1,31 @@
+{
+ "cond": "ddpm_sep_eta0_raw_120k",
+ "n_per_source": 10000,
+ "fid": {
+  "0": 22.314120365367557,
+  "1": 34.5202929892539,
+  "2": 22.129544048556966,
+  "3": 26.88102836695714
+ },
+ "fid_mean": 26.46124644253389,
+ "meta": {
+  "git_commit": "3206b01-dirty",
+  "argv": [
+   "C:\\Users\\user\\Desktop\\genai\\scripts\\gen_checks.py",
+   "--cond",
+   "ddpm_sep_eta0_raw_120k",
+   "--fid",
+   "--no_sscd"
+  ],
+  "config": {
+   "cond": "ddpm_sep_eta0_raw_120k",
+   "fid": true,
+   "no_sscd": true
+  },
+  "gpu": "NVIDIA GeForce RTX 5080",
+  "torch": "2.15.0+cu132",
+  "diffusers": "0.41.0",
+  "smoke": false,
+  "finished": "2026-11-19T07:01:37"
+ }
+}

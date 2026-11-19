@@ -1,0 +1,57 @@
+{
+ "cond": "ddpm_shared_eta0_raw_20k",
+ "n_per_source": 10000,
+ "pairs": {
+  "0v1": {
+   "sscd_mean": 0.675125002861023,
+   "repro_score": 0.792199969291687,
+   "pixel_mae": 0.0789896547794342
+  },
+  "0v2": {
+   "sscd_mean": 0.7231605052947998,
+   "repro_score": 0.901199996471405,
+   "pixel_mae": 0.08473334461450577
+  },
+  "0v3": {
+   "sscd_mean": 0.6743109226226807,
+   "repro_score": 0.7922999858856201,
+   "pixel_mae": 0.09157441556453705
+  },
+  "1v2": {
+   "sscd_mean": 0.738351047039032,
+   "repro_score": 0.910099983215332,
+   "pixel_mae": 0.05796383321285248
+  },
+  "1v3": {
+   "sscd_mean": 0.744574248790741,
+   "repro_score": 0.9394999742507935,
+   "pixel_mae": 0.05819687992334366
+  },
+  "2v3": {
+   "sscd_mean": 0.7422126531600952,
+   "repro_score": 0.9241999983787537,
+   "pixel_mae": 0.05648769810795784
+  }
+ },
+ "sscd_mean": 0.7162890632947286,
+ "repro_score": 0.8765833179155985,
+ "pixel_mae": 0.07132430436710517,
+ "meta": {
+  "git_commit": "3206b01-dirty",
+  "argv": [
+   "C:\\Users\\user\\Desktop\\genai\\scripts\\gen_checks.py",
+   "--cond",
+   "ddpm_shared_eta0_raw_20k"
+  ],
+  "config": {
+   "cond": "ddpm_shared_eta0_raw_20k",
+   "fid": false,
+   "no_sscd": false
+  },
+  "gpu": "NVIDIA GeForce RTX 5080",
+  "torch": "2.15.0+cu132",
+  "diffusers": "0.41.0",
+  "smoke": false,
+  "finished": "2026-11-19T06:32:10"
+ }
+}
