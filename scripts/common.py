@@ -154,7 +154,8 @@ def ddim_sample(model, x_T, eta, step_noise_fn, n_steps=100, on_step=None, autoc
 def git_commit():
     try:
         h = subprocess.run(["git", "rev-parse", "--short", "HEAD"], cwd=ROOT, capture_output=True, text=True).stdout.strip()
-        dirty = subprocess.run(["git", "status", "--porcelain", "--untracked-files=no"], cwd=ROOT,
+        # "-dirty" = uncommitted changes to the CODE (scripts/); log and result files changing during a run do not count
+        dirty = subprocess.run(["git", "status", "--porcelain", "--untracked-files=no", "--", "scripts"], cwd=ROOT,
                                capture_output=True, text=True).stdout.strip()
         return h + ("-dirty" if dirty else "")
     except Exception:

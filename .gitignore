@@ -11,3 +11,6 @@ __pycache__/
 smoke/
 logs/*.out
 logs/status*.json
+logs/progress.json
+logs/pipeline.lock
+logs/STOP
