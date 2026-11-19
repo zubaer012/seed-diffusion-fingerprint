@@ -848,3 +848,16 @@ summary written: 22 conditions
 ===== [145/145] Update results table and plots  (2026-11-19 03:05:02)
 summary written: 22 conditions
 ########## pipeline finished 2026-11-19 03:05:11
+
+########## pipeline started 2026-11-19 06:11:01 (pid 5528, full run, 197 stages)
+
+===== [1/197] Test: my DDIM loop matches diffusers DDIMScheduler  (2026-11-19 06:11:01)
+eta=0.0: timesteps 990..0, worst single-step |mine - diffusers| = 2.38e-07, after all 100 steps = 1.71e-04
+eta=1.0: timesteps 990..0, worst single-step |mine - diffusers| = 4.77e-07, after all 100 steps = 1.13e-06
+DDIM test passed
+
+===== [2/197] Test: stop + resume training gives the identical model  (2026-11-19 06:11:07)
+max weight difference straight vs resumed after 60 steps: 0.00e+00 (largest weight 1.01)
+resume test passed
+
+===== [22/197] Update results table and plots  (2026-11-19 06:11:37)

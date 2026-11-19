@@ -108,7 +108,9 @@ def render():
     est_done = sum(s["est"] for s in ran)
     speed = (sum(s["ended"] - s["started"] for s in ran) / est_done) if est_done > 600 else 1.0
     speed = min(max(speed, 0.5), 2.0)
-    remaining = sum(s["est"] for s in stages if s["state"] == "pending") * speed
+    # pending stages whose outputs already exist will be skipped, so they cost nothing
+    remaining = sum(s["est"] for s in stages if s["state"] == "pending"
+                    and not (s["outputs"] and all(os.path.exists(o) for o in s["outputs"]))) * speed
     cur_left = None
     if cur and state == "running" and pr and pr.get("total") and pr["done"] > 0 and pr.get("started"):
         el = now - pr["started"]
