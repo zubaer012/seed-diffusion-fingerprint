@@ -14,11 +14,11 @@ from common import PLOTS, RESULTS, SAMPLES
 
 OUT = os.path.join(PLOTS, "slides")
 os.makedirs(OUT, exist_ok=True)
-INK, SOFT, GRID = "#14213D", "#4A5568", "#D9DCE3"
-SEP, SHARED, GAN, CTRL = "#3A6EA5", "#E07A2F", "#7A8699", "#A0A7B4"
+INK, SOFT, GRID, PAPER = "#1E1A16", "#5B544B", "#DDD6C8", "#F4F1EA"
+SEP, SHARED, GAN, CTRL = "#1F6F78", "#B4492D", "#8C8478", "#B5AEA2"
 plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 15, "axes.edgecolor": SOFT, "axes.labelcolor": INK,
                      "xtick.color": SOFT, "ytick.color": SOFT, "axes.spines.top": False, "axes.spines.right": False,
-                     "savefig.facecolor": "#FBFBF8", "figure.facecolor": "#FBFBF8", "axes.facecolor": "#FBFBF8"})
+                     "savefig.facecolor": PAPER, "figure.facecolor": PAPER, "axes.facecolor": PAPER})
 
 
 def acc(cond):
@@ -121,7 +121,7 @@ for cond, name in (("ddpm_shared_eta0_ema_80k", "grid_ddpm_shared.png"), ("gan_s
     A = [np.load(os.path.join(SAMPLES, f"{cond}_s{s}.npy"), mmap_mode="r")[:8] for s in range(4)]
     pad = 4
     H = 4 * 32 + 5 * pad; W = 8 * 32 + 9 * pad
-    canvas = np.full((H, W, 3), 251, np.uint8)
+    canvas = np.full((H, W, 3), (244, 241, 234), np.uint8)  # PAPER
     for r in range(4):
         for c in range(8):
             y0, x0 = pad + r * (32 + pad), pad + c * (32 + pad)
