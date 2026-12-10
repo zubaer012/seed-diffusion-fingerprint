@@ -65,6 +65,7 @@ config, seed, GPU and library versions.
 | `scripts/gen_checks.py` | FID (clean-fid) and SSCD reproducibility score |
 | `scripts/summarize.py` | results table and plots |
 | `scripts/make_figures.py` | slide figures, drawn from the results JSON |
+| `scripts/report_figs.py` | report figures (`plots/report/`), drawn from the results JSON and samples |
 | `scripts/pipeline.py` | runs everything in order, resumable, retries once, stops on failure |
 | `scripts/monitor.py` | live progress window |
 | `scripts/test_ddim.py`, `scripts/test_resume.py` | the sampler matches diffusers; a resumed run equals an uninterrupted one |
